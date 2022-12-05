@@ -1,0 +1,55 @@
+@charset "utf-8";
+
+// placeholder色
+$placeholderColor: #c3c3c3;
+
+// メディアクエリの基準幅
+$tb-s: 530px;
+$tb-m: 767px;
+$pc-s: 960px;
+$pc-m: 1280px;
+$pc-l: 1880px;
+
+// vwの基準となる幅 →320px=スマホ最小
+$vw_standard_width: 375;
+
+//font
+$font-weight: (
+    hairline:    100,
+    extra-light: 200,
+    light:       300,
+    nomal:       400,
+    medium:      500,
+    semi-bold:   600,
+    bold:        700,
+    extra-bold:  800,
+    heavy:       900,
+);
+
+$font-line-height: (
+    one : 1,
+    s : 1.2,
+    m : 1.67,
+    l : 2,
+    r : 1.5
+);
+
+$font-letter-spacing: (
+    zero : 0,
+    s: .02em,
+    m: .032em,
+    l: .04em
+);
+
+$path: (
+    img: '/img/'
+);
+
+
+// transition
+$transition01: 0.3s ease-in-out;
+
+
+// color
+$black: #333333;
+$white:	#FFFFFF;

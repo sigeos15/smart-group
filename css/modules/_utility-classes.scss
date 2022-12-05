@@ -1,0 +1,296 @@
+@use '../mixin/mixin' as *;
+@use '../setting/setting' as s;
+
+/*
+* 表示切り替え
+*/
+.pc-none-s{
+    @include pc-s{
+        display: none !important;
+    }
+}
+.pc-on-s{
+    display: none !important;
+    @include pc-s{
+        display: block !important;
+    }
+}
+.pc-none-m{
+    @include pc-m{
+        display: none !important;
+    }
+}
+.pc-on-m{
+    display: none !important;
+    @include pc-m{
+        display: block !important;
+    }
+}
+.pc-none-l{
+    @include pc-l{
+        display: none !important;
+    }
+}
+.pc-on-l{
+    display: none !important;
+    @include pc-l{
+        display: block !important;
+    }
+}
+
+
+/*
+* text 位置
+*/
+.t-left {
+    text-align: left;
+}
+.t-right {
+    text-align: right;
+}
+.t-center {
+    text-align: center;
+}
+
+
+.font-light {
+    @include fontWeight(light);
+}
+.font-nomal {
+    @include fontWeight(nomal);
+}
+.font-medium {
+    @include fontWeight(medium);
+}
+.font-semi-bold {
+    @include fontWeight(semi-bold);
+}
+.font-bold {
+    @include fontWeight(bold);
+}
+.font-extra-bold {
+    @include fontWeight(extra-bold);
+}
+.font-heavy {
+    @include fontWeight(heavy);
+}
+
+.line-height-one{
+    line-height: map-get(s.$font-line-height , one);
+}
+.line-height-r{
+    line-height: map-get(s.$font-line-height , r);
+}
+.line-height-s{
+    line-height: map-get(s.$font-line-height , s);
+}
+.line-height-m{
+    line-height: map-get(s.$font-line-height , m);
+}
+.line-height-l{
+    line-height: map-get(s.$font-line-height , l);
+}
+
+
+.letter-spacing-zero{
+    letter-spacing: map-get(s.$font-letter-spacing, zero);
+}
+.letter-spacing-s{
+    letter-spacing: map-get(s.$font-letter-spacing, s);
+}
+.letter-spacing-m{
+    letter-spacing: map-get(s.$font-letter-spacing, m);
+}
+.letter-spacing-l{
+    letter-spacing: map-get(s.$font-letter-spacing, l);
+}
+
+
+
+/*
+* display切り替え
+*/
+.d-none {
+    display: none;
+}
+.d-block{
+    display: block;
+}
+.d-inline{
+    display: inline;
+}
+.d-inline-block{
+    display: inline-block;
+}
+.d-flex {
+    display: flex;
+}
+.d-grid{
+    display: grid;
+}
+
+
+/*
+* flex
+*/
+.flex-ce{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.align-items-center{
+    align-items: center;
+}
+.align-items-baseline{
+    align-items: baseline;
+}
+.align-items-end{
+    align-items: end;
+}
+
+.justify-content-center{
+    justify-content: center;
+}
+.justify-content-around{
+    justify-content: space-around;
+}
+.justify-content-between{
+    justify-content: space-between;
+}
+.justify-content-end{
+    justify-content: end;
+}
+
+.flex-row{
+    flex-direction: row;
+}
+.flex-row-reverse{
+    flex-direction: row-reverse;
+}
+.flex-column{
+    flex-direction: column;
+}
+.flex-column-reverse{
+    flex-direction: column-reverse;
+}
+
+
+/*
+* margin
+*/
+.no-margin {
+    margin: 0;
+}
+.margin-center{
+    margin: 0 auto;
+}
+.margin-left-auto{
+    margin-left: auto; 
+}
+.margin-right-auto{
+    margin-right: auto; 
+}
+
+
+/*
+* width height
+*/
+.w-100{
+    width: 100%;
+}
+.w-fit-content{
+    width: fit-content;
+}
+.h-auto{
+    height: auto;
+}
+.h-100{
+    height: 100%;
+}
+
+
+
+/*
+* position
+*/
+.position-r{
+    position: relative;
+}
+.position-a{
+    position: absolute;
+}
+.position-s{
+    position: static;
+}
+.position-sticky{
+    position: sticky;
+}
+
+
+
+//SVGスプライトリセットCSS
+.c-svg {
+    display: inline-block;
+    fill: currentColor;
+    vertical-align: top;
+}
+
+
+//animetion
+
+/*きらっと光る*/
+.anima-shine{
+    /*キラッと光る基点とするためrelativeを指定*/
+    position: relative;
+    /*ボタンの形状*/  
+    text-decoration: none;
+    outline: none;
+    overflow: hidden;
+}
+/*キラッと光る*/
+.anima-shine::before {
+    content: '';
+    /*絶対配置でキラッと光るの位置を決める*/
+    position: absolute;
+    top: 0;
+    left: -75%;
+    /*キラッと光る形状*/
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+    transform: skewX(-25deg);
+}
+/*hoverした際の移動のアニメーション*/
+.anima-shine:hover::before {
+    animation: shine 0.7s;
+}
+@keyframes shine {
+    100%{left: 125%;}
+}
+
+
+//ふわっと表示
+// ロード時に実行
+.load-fade {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 1s;
+}
+.load-fade.is-show {
+    opacity: 1;
+    visibility: visible;
+}
+
+// スクロールに合わせて実行
+.scroll-up {
+    opacity: 0; 
+    visibility: hidden;
+    transform: translateY(50px);
+    transition: all 1s;
+}
+.scroll-up.is-show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+}

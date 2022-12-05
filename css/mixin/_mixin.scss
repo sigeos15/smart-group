@@ -1,0 +1,80 @@
+@use '../setting/setting' as s;
+@use "sass:math";
+
+// placeholder
+@mixin placeholder($color) {
+  ::-webkit-input-placeholder {
+    color: $color;
+  }
+  :-ms-input-placeholder {
+    color: $color;
+  }
+  ::-ms-input-placeholder {
+    color: $color;
+  }
+  ::placeholder {
+    color: $color;
+  }
+}
+
+// font-face設定
+@mixin fontFace($name:test, $weight:normal, $path:test ,$type:otf ,$type_text:opentype) {
+  @font-face {
+    font-family: $name;
+    font-weight: $weight;
+    src:
+    url(#{$path}.woff) format('woff'),
+    url(#{$path}.#{$type}) format('#{$type_text}');
+  }
+}
+
+@mixin fontWeight ($weight) {
+  font-weight : map-get(s.$font-weight, $weight);
+}
+
+
+// メディアクエリ
+@mixin tb-s {
+  @media only screen and (min-width: #{s.$tb-s}) {
+    @content;
+  }
+}
+@mixin tb-m {
+  @media only screen and (min-width: #{s.$tb-m}) {
+    @content;
+  }
+}
+@mixin pc-s {
+  @media only screen and (min-width: #{s.$pc-s}) {
+    @content;
+  }
+}
+@mixin pc-m {
+  @media only screen and (min-width: #{s.$pc-m}) {
+    @content;
+  }
+}
+@mixin pc-l {
+  @media only screen and (min-width: #{s.$pc-l}) {
+    @content;
+  }
+}
+
+@mixin min($width) {
+  @media only screen and (min-width: #{$width}px) {
+    @content;
+  }
+}
+
+@mixin max($width) {
+  @media only screen and (max-width: #{$width}px) {
+    @content;
+  }
+}
+
+
+// settingで指定した幅を基準にvwを返す
+@function vw($size, $viewport: s.$vw_standard_width) {
+  $rate: math.div(100, $viewport);
+  @return $rate * $size * 1vw;
+}

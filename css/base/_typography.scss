@@ -1,0 +1,70 @@
+@use '../mixin/mixin' as *;
+@use '../setting/setting' as s;
+
+/**
+・Noto Sans CJK JP／源ノ角ゴシック JP
+　Normal～Heavy
+・DNP 秀英明朝 Pr6N
+　M
+・MultiDisplay
+　ExtraBold Italic,Bold Italic,Regular,Medium,Bold
+・Roboto
+　Bold
+*/
+
+h1{
+    font-size: 32px;
+    @include fontWeight(bold);
+}
+
+h2,
+h3 {
+    font-size: 28px;
+    @include fontWeight(bold);
+}
+
+a {
+    text-decoration: none;
+}
+
+/*
+* 読み込んだフォント
+*/
+// @font-face {
+//  src: url(../font/gotham/GothamNarrow-Black.otf) format("opentype"),
+//  url(../font/gotham/GothamNarrow-Medium.otf) format("opentype");
+//  font-family: "GothamNarrow";
+//  font-weight: 500;
+//  font-display: swap;
+// }
+
+
+.font-noto-sans-cjk-jp{
+    font-family: noto-sans-cjk-jp, sans-serif;
+}
+.font-source-han-sans-cjk-ja{
+    font-family: source-han-sans-cjk-ja, sans-serif;
+}
+.font-dnp-shuei-mincho-pr6n{
+    font-family: dnp-shuei-mincho-pr6n, sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+.font-multi-display{
+    font-family: multi-display, sans-serif;
+}
+.font-multi-display-bold-italic{
+    font-family: multi-display, sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+.font-multi-display-extra-italic{
+    font-family: multi-display, sans-serif;
+    font-weight: 800;
+    font-style: italic;
+}
+.font-robot{
+    font-family: roboto, sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}

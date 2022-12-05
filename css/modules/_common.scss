@@ -1,0 +1,35 @@
+@use '../mixin/mixin' as *;
+@use '../setting/setting' as *;
+
+
+/*
+* container
+*/
+.container-base {
+    margin: 0 auto;
+    position: relative;
+}
+
+.container-l{
+    @extend .container-base;
+    width : vw(344);
+    max-width: 1026px;
+    // @include media(pc-s){
+    //     width: 91.72vw;
+    // }   
+}
+
+.container-m{
+    @extend .container-base;
+    width : vw(344);
+    max-width: 960px;
+}
+
+
+.inner-container-l{
+    width: 85.02vw;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+
