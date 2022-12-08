@@ -56,8 +56,8 @@
 .font-light {
     @include fontWeight(light);
 }
-.font-nomal {
-    @include fontWeight(nomal);
+.font-normal{
+    @include fontWeight(normal);
 }
 .font-medium {
     @include fontWeight(medium);
@@ -105,6 +105,20 @@
     letter-spacing: map-get(s.$font-letter-spacing, l);
 }
 
+
+.text-uppercase{
+    text-transform: uppercase;
+}
+.text-lowercase{
+    text-transform: lowercase;
+}
+
+.color-black{
+    color: s.$black;
+}
+.color-white{
+    color: s.$white;
+}
 
 
 /*

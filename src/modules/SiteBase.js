@@ -3,9 +3,39 @@ class SiteBase {
         this.header = document.querySelector('#header');
         this.body = document.querySelector('#body');
 
+        this._mouseHover();
         this._bodyAddPaddingTop();
         this._frontHeaderSetting();
-        this._floatCtaSetting();
+        // this._floatCtaSetting();
+    }
+
+    _mouseHover(){
+        window.addEventListener('DOMContentLoaded', () => {
+            const pcNav = document.querySelectorAll('.js-pc-nav > li');
+            const hoverLink = document.querySelector('.js-hover-target');
+            const hoverActiveContents = document.querySelector('.header__pc-nav-hover');
+            function close(){
+                hoverActiveContents.style.height = '0px';
+                hoverActiveContents.style.opacity = 0;
+                hoverActiveContents.style.visibility = 'hidden';
+            }
+            hoverLink.addEventListener('mouseover', () => {
+                hoverActiveContents.style.height = '60px';
+                hoverActiveContents.style.opacity = 1;
+                hoverActiveContents.style.visibility = 'visible';
+                hoverActiveContents.style.backgroundColor = '#F7F7F7';
+            });
+            hoverActiveContents.addEventListener('mouseleave', () => {
+                close();
+            });
+            pcNav.forEach(el => {
+                if(el.classList.contains('js-hover-target') !== true){
+                    el.addEventListener('mouseover', () => {
+                        close();
+                    });
+                }
+            });
+        });
     }
 
     _bodyAddPaddingTop(){
@@ -15,29 +45,15 @@ class SiteBase {
     }
 
     _frontHeaderSetting(){
-        window.addEventListener('DOMContentLoaded', function(){
-            let body = document.querySelector('body');
-            let siteHeader = document.querySelector('.site-header');
-            // フロントページのみ
-            if( body.classList.contains('home') == true ){
-                window.addEventListener('scroll', function(){
-                    if(window.scrollY >= 50){
-                        siteHeader.style.backgroundColor = "#fff";
-                    }
-                    if(window.scrollY < 50){
-                        siteHeader.style.backgroundColor = "transparent";
-                    }
-                });
-            } else {
-                window.addEventListener('scroll', function(){
-                    if(window.scrollY >= 50){
-                        siteHeader.classList.add('is-scroll')
-                    }
-                    if(window.scrollY < 50){
-                        siteHeader.classList.remove('is-scroll')
-                    }
-                });
-            }
+        window.addEventListener('DOMContentLoaded', () => {            
+            window.addEventListener('scroll', () => {
+                if(window.scrollY >= 50){
+                    this.header.classList.add('is-scroll');
+                }
+                if(window.scrollY < 50){
+                    this.header.classList.remove('is-scroll');
+                }
+            });
         });
     }
 

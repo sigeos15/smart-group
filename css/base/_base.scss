@@ -13,6 +13,7 @@ html,body {
   position: relative;
   scroll-behavior: smooth;
   color: $black;
+  background-color: $white2;
 }
 
 body {
@@ -48,6 +49,12 @@ img {
   height: auto;
   display: block;
   vertical-align: bottom;
+}
+
+a{
+  &:hover{
+    cursor: pointer;
+  }
 }
 
 

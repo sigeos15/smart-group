@@ -13,13 +13,13 @@
 */
 
 h1{
-    font-size: 32px;
+    font-size: 40px;
     @include fontWeight(bold);
 }
 
 h2,
 h3 {
-    font-size: 28px;
+    font-size: 29px;
     @include fontWeight(bold);
 }
 
