@@ -72,7 +72,7 @@
                         </ul>
 
                         <!-- cta -->
-                        <a href="/redirect" class="header__pc-nav__cta flex-ce font-bold">
+                        <a href="/contact" class="header__pc-nav__cta flex-ce font-bold">
                             <svg id="email_2_" data-name="email (2)" xmlns="http://www.w3.org/2000/svg" width="20" height="14" viewBox="0 0 20 14">
                                 <g id="グループ_43389" data-name="グループ 43389" transform="translate(0 0)">
                                     <path id="パス_156551" data-name="パス 156551" d="M18.242,76H1.758A1.756,1.756,0,0,0,0,77.75v10.5A1.756,1.756,0,0,0,1.758,90H18.242A1.756,1.756,0,0,0,20,88.25V77.75A1.756,1.756,0,0,0,18.242,76Zm-.27,1.167-7.518,7.509a.686.686,0,0,1-.908,0L2.028,77.167ZM1.172,88.036V77.964L6.213,83Zm.856.8,5.013-5.007L8.716,85.5a1.86,1.86,0,0,0,2.568,0l1.675-1.673,5.013,5.007Zm16.8-.8L13.787,83l5.042-5.036Z" transform="translate(0 -76)" fill="#086e8a"/>
@@ -146,7 +146,7 @@
                                 </svg>
                             </div>
                         </a>
-                        <a href="<?php echo site_url('/recruit'); ?>" class="header__hum__bottom-link header__hum__bottom-link--bottom d-flex align-items-center t-center font-bold position-r">
+                        <a href="<?php echo site_url('/recruit-contact'); ?>" class="header__hum__bottom-link header__hum__bottom-link--bottom d-flex align-items-center t-center font-bold position-r">
                             <svg xmlns="http://www.w3.org/2000/svg" width="19.999" height="23.345" viewBox="0 0 19.999 23.345">
                             <g id="email_2_" data-name="email (2)" transform="translate(-0.001 2)">
                                 <g id="グループ_43389" data-name="グループ 43389" transform="translate(0 0)">
