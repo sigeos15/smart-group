@@ -11,33 +11,31 @@ import Accordion from "./modules/Accordion";
 import ToTopScroll from "./modules/ToTopScroll";
 import Tab from "./modules/Tab";
 import Panel from "./modules/Panel";
+import Animation from "./modules/Animation";
 
 
 // Instantiate a new object using our modules/classes
-const siteBase = new SiteBase();
-const mobileMenu = new MobileMenu();
+new SiteBase();
+new MobileMenu();
 
-// const frontHeroSlider = new HeroSlider('front-hero-slider',{
-//   type: "carousel",
-//   autoplay: 3000,
-//   focusAt: 'center',
-//   perView: 4.3,
-//   gap: 0,
-//   breakpoints: {
-//     1400: {
-//       perView: 3.5,
-//     },
-//     1000: {
-//       perView: 2.2
-//     },
-//     800: {
-//       perView: 1.8
-//     },
-//     600: {
-//       perView: 1.108,
-//     }
-//   }
-// }, 'front-hero-slider__bullets');
+new HeroSlider('front-hero-slider',{
+    type: "carousel",
+    autoplay: 3000,
+    focusAt: 'center',
+    perView: 1.8,
+    gap: 0,
+    breakpoints: {
+        1400: {
+        perView: 2,
+        },
+        1000: {
+        perView: 1.8
+        },
+        600: {
+        perView: 1.28,
+        }
+    }
+}, 'front-hero-slider__bullets');
 
 
 
@@ -45,5 +43,6 @@ new Accordion();
 new ToTopScroll();
 new Tab();
 new Panel();
+new Animation();
 
 

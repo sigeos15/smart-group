@@ -37,3 +37,22 @@
     max-width: 940px;
 }
 
+
+.home-section-title{
+    &__h2{
+        font-family: multi-display, sans-serif;
+        font-size: 40px;
+        letter-spacing: .06em;
+        line-height: 1.2;
+        font-weight: bold;
+        text-transform: uppercase;
+        color: $navy;
+    }
+    &__sub-title{
+        font-size: 14px;
+        letter-spacing: .075em;
+        line-height: 2.57;
+        font-weight: bold;
+        color: $navy;
+    }
+}

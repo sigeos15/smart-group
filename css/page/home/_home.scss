@@ -1,2 +1,417 @@
 @use '../../mixin/mixin' as *;
 @use '../../setting/setting' as *;
+
+
+.home-fv{
+    padding: 165px 0 80px;
+    @include pc-s{
+        padding: 140px 0 40px;
+    }
+
+    .roop-wrapper{
+        @include pc-s{
+            height: 272px;
+        }
+    }
+    .marquee-inline{
+        font-size: 76px;
+        line-height: 1.14;
+        @include pc-s{
+            font-size: 192px;
+        }
+    }
+
+    &__inner{
+        width: vw(376, 414);
+        transform: translate(2px, -28px);
+        @include pc-s{
+            width: vw(1280, 1440);
+            max-width: 1280px;
+            transform: translate(0, -80px);
+        }
+    }
+
+    &__pc-inner{
+        @include pc-s{
+            width: 876px;
+        }
+    }
+
+    &__title{
+        color: $navy;
+        line-height: 1.37;
+        font-size: 30px;
+        letter-spacing: .05em;
+        margin-bottom: 20px;
+        &--span{
+            color: #086E8A;
+        }
+        @include pc-s{
+            font-size: 70px;
+            line-height: 1.43;
+            margin-bottom: 16px;
+        }
+    }
+
+    &__sub-title{
+        color: $navy;
+        font-size: 14px;
+        letter-spacing: .18em;
+        margin-bottom: 40px;
+        @include pc-s{
+            font-size: 16px;
+        }
+    }
+
+    &__btn{
+        width: 190px;
+        height: 44px;
+        background-color: $navy;
+        box-shadow: 3px 5px 10px rgba($black, .18);
+        border-radius: 3px;
+        transition: $transition01;
+        & svg{
+            margin-right: 10px;
+        }
+        & path{ transition: $transition01; }
+        &:hover{
+            background-color: $white;
+            color: $navy;
+            & path{
+                fill: $navy;
+            }
+        }
+        @include pc-s{
+            width: 220px;
+            height: 64px;
+        }
+    }
+}
+
+
+
+.home-hero-slider{
+    padding: 80px 0  160px;
+    @include pc-s{
+        padding: 110px 0  240px;
+    }
+    .glide__btn{
+        top: -20px;
+        transform: translateY(-100%);
+        right: 5.56%;
+    }
+    .slider__arrow{
+        & circle,
+        & path{
+            transition: $transition01;
+        }
+        &:hover{
+            & circle{
+                fill :$navy;
+            }
+            & path{
+                fill :white;
+            }
+        }
+    }
+}
+
+
+
+.our-business{
+    padding-bottom: 120px;
+    overflow: hidden;
+    @include tb-m{
+        padding-bottom: 80px;
+    }
+    .home-section-title{
+        margin-bottom: 20px;
+        position: relative;
+        z-index: 5;
+        @include tb-m{
+            margin-bottom: 60px;
+        }
+    }
+
+    &__wrapper{
+        &::before{
+            content:'';
+            display: block;
+            background-color: #EFF3F6;
+            width: vw(280, 414);
+            max-width: 1320px;
+            position: absolute;
+            top: -45px;
+            right: 0;
+            bottom: -45px;
+            z-index: 0;
+            @include pc-s{
+                top: 147px;
+                bottom: -224px;
+                width: vw(1320, 1440);
+                max-width: 1320px;
+            }
+        }
+    }
+
+    &--ul{
+        margin-bottom: 100px;
+        gap: 40px 0;
+        z-index: 5;
+        @include tb-m{
+            margin-bottom: 80px;
+            gap: 0 40px;
+            grid-template-columns: repeat(auto-fit, calc((100% - 80px)/3));
+        }
+    }
+    &--li{
+        &:not(&:last-of-type){
+            padding-bottom: 40px;
+            border-bottom: 1px solid $navy;
+            @include tb-m{
+                padding-bottom: 0;
+                border-bottom: none;
+            }
+        }
+    }
+    &__img{
+        margin-bottom: 20px;
+        @include tb-m{
+            margin-bottom: 16px;
+        }
+    }
+    &__title{
+        color: $navy;
+        font-size: 24px;
+        letter-spacing: .075em;
+        line-height: 2;
+        margin-bottom: 10px;
+        @include tb-m{
+            font-size: 28px;
+        }
+    }
+    &__text{
+        color: $navy;
+        font-size: 14px;
+        letter-spacing: .075em;
+        line-height: 1.67;
+        @include tb-m{
+            font-size: 16px;
+        }
+    }
+
+    &__btn{
+        border-radius: 3px;
+        border: 1px solid $navy;
+        width: 100%;
+        height: 52px;
+        letter-spacing: .08em;
+        position: relative;
+        @include pc-s{
+            width: 220px;
+            height: 64px;
+            padding-left: 40px;
+            justify-content: flex-start !important;
+            &::before{
+                content: '';
+                position: absolute;
+                top: 50%;
+                right: 40px;
+                transform: translate(0, -50%);
+                transition: $transition01;
+                width: 24px;
+                height: 1px;
+                display: block;
+                background-color: $navy;
+            }
+        }
+        
+        &--asset{
+            position: absolute;
+            top: 50%;
+            right: 32.5px;
+            transform: translate(0, -50%);
+            transition: $transition01;
+        }
+        &:hover{
+            .our-business__btn--asset{
+                transform: translate(10px, -50%);
+            }
+            &::before{
+                width: 84px;
+                right: -20px;
+            }
+        }
+    }
+}
+
+
+.recruit{
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+    &::before{
+        content: url(./../images/recuruit-bg-sm.svg);
+        position: absolute;
+        top: 38.3px;
+        left: 50%;
+        transform: translate(-50%, 0);
+    }
+    @include pc-s{
+        padding: 239px 0 24px;
+        &::before{
+            content: url(./../images/recuruit-bg-pc.svg);
+            top: 0;
+        }
+    }
+
+    .home-section-title{
+        margin-bottom: 56px;
+        @include pc-s{
+            margin-bottom: 80px;
+        }
+    }
+
+    &__warpper{
+        @include pc-s{
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+    }
+
+    &__title{
+        font-size: 36px;
+        letter-spacing: .075em;
+        line-height: 1.67;
+        margin-bottom: 62px;
+        color: $navy;
+        position: relative;
+        &::before{
+            content:'';
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            display: block;
+            width: 54px;
+            height: 3px;
+            background-color: $navy;
+        }
+    }
+
+    &--ul{
+        margin-bottom: 80px;
+        @include pc-s{
+            margin-bottom: 0;
+            width: vw(586, 1100);
+            max-width: 586px;
+        }
+    }
+    &--li{
+        &:first-of-type{
+            margin-bottom: 9px;
+        }
+    }
+
+    .our-business__btn{
+        @include pc-s{
+            transform: translateY(-226px);
+        }
+    }
+}
+
+
+.gr-com{
+    padding: 80px 0 110px;
+    @include pc-s{
+        padding: 160px 0 80px;
+    }
+
+    .home-section-title{
+        margin-bottom: 20px;
+        @include pc-s{
+            margin-bottom: 64px;
+        }
+    }
+
+    &__inner{
+        max-width: 1100px;
+    }
+
+    &__contents{
+        @include pc-s{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+    }
+
+    &__content{
+        @include pc-s{
+            width: 50%;
+        }
+        &--right{
+            background-color: #EC6700;
+            padding: 80px 0;
+            &--inner{
+                width: vw(363, 414);
+                max-width: 438px;
+                transform: translateX(-10px);
+            }
+            @include pc-s{
+                height: 536px;
+                margin-top: 40px;
+            }
+        }
+        &--left{
+            background-color: $white;
+            height: 228px;
+            @include pc-s{
+                height: 536px;
+            }
+        }
+        &__title{
+            font-size: 26px;
+            letter-spacing: .075em;
+            line-height: 1.67;
+            margin-bottom: 62px;
+            color: $white;
+            position: relative;
+            &::before{
+                content:'';
+                position: absolute;
+                bottom: -20px;
+                left: 0;
+                display: block;
+                width: 54px;
+                height: 3px;
+                background-color: $white;
+            }
+            @include pc-s{
+                font-size: 40px;
+                margin-bottom: 66px;
+            }
+        }
+
+        &__text{
+            letter-spacing: .075em;
+            line-height: 2;
+            margin-bottom: 112px;
+            @include pc-s{
+                margin-bottom: 56px;
+            }
+        }
+
+        .our-business__btn{
+            border-color: $white;
+            color: $white;
+            & path{
+                fill: $white;
+            }
+            &::before{
+                background-color: $white;
+            }
+        }
+        
+    }
+}

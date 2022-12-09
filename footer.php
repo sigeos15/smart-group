@@ -131,7 +131,7 @@
                     <p class="footer__bottom__left__text--text footer__bottom__left__text--text2"><a href="tel:+06-4950-4776" class="footer__bottom__left__text--text font-bold">TEL. 06-4950-4776</a><a href="tel:06-4950-9398" class="footer__bottom__left__text--text font-bold">FAX. 06-4950-9398</a></p>
                 </div>
                 <div class="footer__bottom__left__insta">
-                    <a href="" target="_blank" class="footer__bottom__left__insta__header d-block font-medium font-multi-display color-white">
+                    <a href="https://www.instagram.com/smartgroup.co.ltd.all/" target="_blank" class="footer__bottom__left__insta__header d-block font-medium font-multi-display color-white">
                         FOLLW US ON
                         <span>
                             <svg id="instagram" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">

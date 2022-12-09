@@ -16,6 +16,7 @@ header
         @include pc-s{
             .header__wrapper{
                 height: 84px;
+                padding-top: 17px;
             }
         }
     }
@@ -26,6 +27,7 @@ header
         padding-left: 5px;
         padding-top: 8px;
         background-color: $white2;
+        transition: $transition01;
         @include pc-s{
             padding-top: 27px;
             padding-left: 0;

@@ -15,6 +15,17 @@
         display: block !important;
     }
 }
+.tb-none-s{
+    @include tb-s{
+        display: none !important;
+    }
+}
+.tb-on-s{
+    display: none !important;
+    @include tb-s{
+        display: block !important;
+    }
+}
 .pc-none-m{
     @include pc-m{
         display: none !important;
@@ -23,6 +34,17 @@
 .pc-on-m{
     display: none !important;
     @include pc-m{
+        display: block !important;
+    }
+}
+.tb-none-m{
+    @include tb-m{
+        display: none !important;
+    }
+}
+.tb-on-m{
+    display: none !important;
+    @include tb-m{
         display: block !important;
     }
 }
@@ -258,7 +280,9 @@
 }
 
 
-//animetion
+/* --------------------------------
+animetion
+----------------------------------- */
 
 /*きらっと光る*/
 .anima-shine{
@@ -314,4 +338,114 @@
     opacity: 1;
     visibility: visible;
     transform: translateY(0px);
+}
+
+
+//簡易的な無限ループ
+.roop-wrapper{
+    position: relative;
+    // max-width: 1000px;
+    height: 70px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.marquee-anim {
+    transition: all .3s;
+}
+
+.marquee-anim{
+    opacity: 1;
+    animation: marquee 30s linear infinite;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    // transform: translate(-50%, 0);
+    white-space: nowrap;
+    // margin-top: -8vh;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translate(-40%, 0%);
+    }
+    100%{
+        transform: translate(-60%, 0%);
+    }
+}
+
+.marquee-inline{
+    display: block;
+    padding-right: 0.5em;
+    white-space: nowrap;
+    color: #F7F7F7;
+    text-align: center;
+    white-space: nowrap;
+    text-shadow: #2B4285 .5px .5px 0px, #2B4285 -.5px .5px 0px, #2B4285 .5px -.5px 0px, #2B4285 -.5px -.5px 0px;
+}
+
+
+
+//Pure CSS Text Reveal
+.anima-reveal-text,
+.anima-reveal-text::after {
+    animation-delay: var(--animation-delay, 2s);
+    animation-iteration-count: var(--iterations, 1);
+    animation-duration: var(--duration, 800ms);
+    animation-fill-mode: both;
+    animation-timing-function: cubic-bezier(0.0, 0.0, 0.2, 1);
+}
+
+.anima-reveal-text {
+    --animation-delay: var(--delay, 0);
+    --animation-duration: var(--duration, 800ms);
+    --animation-iterations: var(--iterations, 1);
+    position: relative;
+    font-size: 10vw;
+    animation-name: clip-text;
+    color: #FFF;
+    white-space: nowrap;
+    cursor: default;
+    
+    &::after {
+        content: "";
+        position: absolute;
+        z-index: 999;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: s.$navy;
+        transform: scaleX(0);
+        transform-origin: 0 50%;
+        pointer-events: none;
+        animation-name: text-revealer;
+    }
+}
+@keyframes clip-text {
+    from {
+        clip-path: inset(0 100% 0 0);
+    }
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+@keyframes text-revealer {
+    0%, 50% {
+        transform-origin: 0 50%;
+    }
+    
+    60%, 100% {
+        transform-origin: 100% 50%;   
+    }
+
+    
+    60% {
+        transform: scaleX(1);
+    }
+    
+    100% {
+        transform: scaleX(0);
+    }
 }
