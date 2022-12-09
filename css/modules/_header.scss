@@ -193,7 +193,7 @@ header
         flex-shrink: 0;
         margin-left: 60px;
         & a{
-            color: $black2;
+            color: $navy2;
             font-weight: bold;
             letter-spacing: .04em;
             &:hover{
@@ -216,7 +216,7 @@ header
                 bottom: -3px;
                 left: 50%;
                 transform: translate(-50%, -50%);
-                background-color: $black2;
+                background-color: $navy2;
                 height: 2px;
                 width: 100%;
             }
@@ -268,7 +268,7 @@ header
             }
             &:hover{
                 &::before{
-                    background-color: $black2;
+                    background-color: $navy2;
                     opacity: 1;
                 }
             }

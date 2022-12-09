@@ -15,25 +15,25 @@
 
 .container-l{
     @extend .container-base;
-    width : vw(374);
+    width : vw(374, 414);
     max-width: 1400px;   
 }
 
 .container-m{
     @extend .container-base;
-    width : vw(374);
+    width : vw(374, 414);
     max-width: 1100px;
 }
 
 .container-960{
     @extend .container-base;
-    width : vw(374);
+    width : vw(374, 414);
     max-width: 960px;
 }
 
 .container-940{
     @extend .container-base;
-    width : vw(374);
+    width : vw(374, 414);
     max-width: 940px;
 }
 

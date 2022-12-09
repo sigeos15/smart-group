@@ -168,8 +168,10 @@
             </div>
         </div>
 
+        <?php if(!is_front_page()): ?>
         <!-- breadcrumb -->
         <section class="breadcrumb pc-none-s">
     
         </section>
+        <?php endif; ?>
     </header>
