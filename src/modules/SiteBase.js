@@ -39,7 +39,7 @@ class SiteBase {
     }
 
     _bodyAddPaddingTop(){
-        window.addEventListener('load', (event) => {
+        window.addEventListener('DOMContentLoaded', (event) => {
             this.body.style.paddingTop = this.header.clientHeight + 'px';
         });
     }

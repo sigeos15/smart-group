@@ -56,3 +56,39 @@
         color: $navy;
     }
 }
+
+
+
+.page-header{
+    height: 240px;
+    background-position: right;
+    background-size: vw(240,414) 100%;
+    padding-top: 66px;
+    margin-bottom: 40px;
+    @include pc-s{
+        padding-top: 79px;
+        margin-bottom: 0;
+        background-size: vw(980,1400) 100%;
+    }
+    @include min(1400){
+        background-size: 980px 100%;
+    }
+    &.business{
+        background-image: url(./../images/business-heade-bg-sm.png);
+        @include tb-s{
+            background-image: url(./../images/business-heade-bg-pc.png);
+        }
+    }
+
+    &__title{
+        font-size: 40px;
+        letter-spacing: .075em;
+        color: $navy;
+    }
+    &_sub-title{
+        font-size: 18px;
+        letter-spacing: .075em;
+        line-height: 1.67;
+        color: $navy;
+    }
+}

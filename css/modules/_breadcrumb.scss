@@ -1,0 +1,32 @@
+@use '../mixin/mixin' as *;
+@use '../setting/setting' as *;
+
+.breadcrumb{
+    &__inner{
+        width: vw(384,414);
+        max-width: 1100px;
+    }
+
+    &--ul{
+        overflow-x: scroll;
+        height: 52px;
+        gap: 0 10px;
+        @include pc-s{
+            height: 54px;
+            gap: 0 8px;
+        }
+    }
+    &--li{
+        color: #404040;
+        font-weight: 500;
+        & a{
+            color: #404040;
+            font-weight: 500;
+        }
+        &:first-of-type{
+            & a{
+                color: #D9D9D9;
+            }
+        }
+    }
+}

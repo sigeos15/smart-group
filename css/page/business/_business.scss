@@ -1,0 +1,147 @@
+@use '../../mixin/mixin' as *;
+@use '../../setting/setting' as *;
+
+.business-group{
+    padding: 80px 0;
+    background-color: #EFF3F6;
+
+    &--pattern2{
+        padding: 80px 0 160px;
+        background-color: none;
+        .business-group--ul{
+            gap: 40px 0;
+            max-width: 740px;
+            margin: 0 auto;
+            @include tb-m{
+                gap: 0 40px;
+                grid-template-columns: repeat(auto-fit, calc( (100% - 60px) / 2 ));
+            }
+        }
+        .business-group__text{
+            @include tb-m{
+                text-align: left;
+            }
+        }
+    }
+
+    &__title{
+        font-size: 24px;
+        color: $navy;
+        margin-bottom: 22px;
+        @include tb-m{
+            font-size: 29px;
+            text-align: left;
+            margin-bottom: 60px;
+        }
+    }
+
+    &--ul{
+        gap: 42px 0;
+        @include tb-m{
+            gap: 0 40px;
+            grid-template-columns: repeat(auto-fit, calc( (100% - 80px) / 3 ));
+        }
+    }
+
+    &__img{
+        border-radius: 4px;
+        box-shadow: 2px 4px 10px rgba($black, .3);
+        margin-bottom: 10px;
+        @include tb-m{
+            margin-bottom: 24px;
+        }
+        &::before{
+            content: '';
+            display: block;
+            top:0;
+            left:0;
+            right:0;
+            bottom:0;
+            transition: $transition01;
+            pointer-events: none;
+            position: absolute;
+        }
+        &:hover{
+            &::before{
+                background-color: rgba($navy, .2);
+                pointer-events: auto;
+                @include tb-m{
+                    background-color: rgba(#2B4285, .8);
+                }
+            }
+            .business-group__img__link{
+                opacity: 1;
+                pointer-events: auto;
+            }
+        }
+        &__link{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            font-size: 14px;
+            letter-spacing: .1em;
+            border-radius: 100vh;
+            border: 1px solid rgba($white, .8);
+            width: 200px;
+            height: 39px;
+            opacity: 0;
+            transition: $transition01;
+            pointer-events: none;
+            @include tb-m{
+                border: none;
+                &::after{
+                    content:'';
+                    position: absolute;
+                    bottom : -8px;
+                    left: 50%;
+                    transform: translate(-50%, 0);
+                    width: 40px;
+                    height: 1px;
+                    display: block;
+                    background-color: $white;
+                    transition: $transition01;
+                }
+            }
+            &::before{
+                content: url('./../images/btn-arrow.svg');
+                top: 50%;
+                right: 20px;
+                transform: translate(0, -50%);
+                position: absolute;
+                transition: $transition01;
+                @include tb-m{
+                    display: none;
+                }
+            }
+
+            &:hover{
+                &::before{
+                    transform: translate(10px, -50%);
+                }
+                &::after{
+                    width: 100%;
+                }
+            }
+        }
+    } // end __img
+
+    &__text{
+        color: $navy;
+        font-size: 20px;
+        letter-spacing: .075em;
+        line-height: 2.4;
+        @include tb-m{
+            letter-spacing: .1em;
+            text-align: center;
+        }
+    }
+
+    &__text2{
+        color: $navy;
+        font-size: 14px;
+        letter-spacing: .075em;
+        line-height: 1.61;
+        margin-top: 8px;
+    }
+}
