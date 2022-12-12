@@ -23,7 +23,9 @@
             color: #404040;
             font-weight: 500;
         }
-        &:first-of-type{
+        &:first-of-type,
+        &.parent{
+            color: #D9D9D9;
             & a{
                 color: #D9D9D9;
             }

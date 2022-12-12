@@ -79,6 +79,24 @@
             background-image: url(./../images/business-heade-bg-pc.png);
         }
     }
+    &.telecom{
+        background-image: url(./../images/telecom-header-bg-sm.png);
+        @include tb-s{
+            background-image: url(./../images/telecom-header-bg-pc.png);
+        }
+    }
+    &.wholesale{
+        background-image: url(./../images/wholesale-header-bg-sm.png);
+        @include tb-s{
+            background-image: url(./../images/wholesale-header-bg-pc.png);
+        }
+    }
+    &.sdgs{
+        background-image: url(./../images/sdgs-header-bg-sm.png);
+        @include tb-s{
+            background-image: url(./../images/sdgs-header-bg-pc.png);
+        }
+    }
 
     &__title{
         font-size: 40px;
@@ -91,4 +109,14 @@
         line-height: 1.67;
         color: $navy;
     }
+}
+
+/****
+is tab切り替え
+***/
+.js-panel{
+    display:none;
+}
+.js-panel.is-show{
+    display:block;
 }

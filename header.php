@@ -92,9 +92,9 @@
                         <nav class="d-flex">
                         <ul class="header__pc-nav--ul d-flex align-items-center justify-content-between">
                                 <li style="opacity: 0; pointer-events: none;">TOP</li>
-                                <li><a href="<?php echo site_url('/company/#communication'); ?>">通信事業</a></li>
-                                <li><a href="<?php echo site_url('/company/#sales'); ?>">販売・卸し事業</a></li>
-                                <li><a href="<?php echo site_url('/company/#sdgs'); ?>">SDGsの取り組み</a></li>
+                                <li><a href="<?php echo site_url('/telecom'); ?>">通信事業</a></li>
+                                <li><a href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業</a></li>
+                                <li><a href="<?php echo site_url('/sgds'); ?>">SDGsの取り組み</a></li>
                                 <li style="opacity: 0; pointer-events: none;">採用情報</li>
                             </ul>
                             <div class="header__pc-nav__cta" style="opacity: 0; pointer-events: none;"></div>
@@ -115,13 +115,13 @@
                                 <a class="header__hum__link font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/business'); ?>">事業紹介<span class="header__hum__link--span font-multi-display text-uppercase font-normal">Business</span></a>
                             </li>
                             <li class="header__hum--li">
-                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/business'); ?>">通信事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">communication</span></a>
+                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/telecom'); ?>">通信事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">communication</span></a>
                             </li>
                             <li class="header__hum--li">
-                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/business'); ?>">販売・卸し事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">Sales Wholesale</span></a>
+                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">Sales Wholesale</span></a>
                             </li>
                             <li class="header__hum--li">
-                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/business'); ?>">SDGsの取り組み<span class="header__hum__link--span font-multi-display text-uppercase font-normal">SDGs Initiatives</span></a>
+                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/sdgs'); ?>">SDGsの取り組み<span class="header__hum__link--span font-multi-display text-uppercase font-normal">SDGs Initiatives</span></a>
                             </li>
                             <li class="header__hum--li">
                                 <a class="header__hum__link font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/company'); ?>">会社紹介<span class="header__hum__link--span font-multi-display text-uppercase font-normal">Company</span></a>

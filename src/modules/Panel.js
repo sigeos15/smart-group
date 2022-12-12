@@ -1,7 +1,7 @@
 class Panel{
     constructor(){
-        this.tabs = document.querySelectorAll('.js-comparison-tab');
-        this.panels = document.querySelectorAll(`[panel]`);
+        this.tabs = document.querySelectorAll('.js-tab');
+        this.panels = document.querySelectorAll('.js-panel');
         this.event();
     }
 
@@ -13,18 +13,13 @@ class Panel{
 
     tabSwitch(el){
         // タブのclassの値を変更
-        document.querySelectorAll('.is-comparison-active')[0].classList.remove('is-comparison-active');
-        el.classList.add('is-comparison-active');
+        document.querySelectorAll('.is-active')[0].classList.remove('is-active');
+        el.classList.add('is-active');
+        document.querySelectorAll('.is-show')[0].classList.remove('is-show');
         // コンテンツのclassの値を変更
         const arrayTabs = Array.prototype.slice.call(this.tabs);
         const panelIndex = arrayTabs.indexOf(el);
-        this.panels.forEach( e => {
-            if( e.getAttribute('panel') == panelIndex ){
-                e.classList.add('is-comparison-show');
-            } else {
-                e.classList.remove('is-comparison-show');
-            }
-        })
+        this.panels[panelIndex].classList.add('is-show');
     }
 }
 

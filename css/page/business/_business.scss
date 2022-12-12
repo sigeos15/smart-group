@@ -64,7 +64,6 @@
         &:hover{
             &::before{
                 background-color: rgba($navy, .2);
-                pointer-events: auto;
                 @include tb-m{
                     background-color: rgba(#2B4285, .8);
                 }

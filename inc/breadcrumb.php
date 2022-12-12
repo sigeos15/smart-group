@@ -6,11 +6,13 @@
             <li class="breadcrumb--li">
                 <a href="/">TOP</a>
             </li>
-            <li class="breadcrumb--li">&gt;</li>
-            <?php if(is_page('business')): ?> 
-                <li class="breadcrumb--li">
-                    <a>TOP</a>
+            <?php if(is_page('telecom') || is_page('wholesale') || is_page('sdgs')): ?> 
+                <li class="breadcrumb--li parent">&gt;</li>
+                <li class="breadcrumb--li parent">
+                    <a href="<?php echo site_url('/business'); ?>">事業紹介</a>
                 </li>
+                <li class="breadcrumb--li">&gt;</li>
+            <?php else: ?>
                 <li class="breadcrumb--li">&gt;</li>
             <?php endif; ?>
             <li class="breadcrumb--li">
