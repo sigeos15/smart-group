@@ -1,14 +1,14 @@
 <section class="business-show-panel-header">
     <div class="business-show-panel-header__inner margin-center">
-        <h2 class="business-show-panel-header__title font-heavy">時代の移り変わりに合わせて変化する、<br class="pc-on-s">店舗ビジネスに対応した「<span style="color:#086E8A;">課題解決型</span>」サービスのご提供</h2>
-        <p class="business-show-panel-header__text t-center font-heavy">新時代の集客方法、市場自由化によるコスト削減、IoTやICTを活用した業務効率化、補助金などの施策案など、店舗に求められる課題は、利便性が増すごとに比例して増えていきます。 そんな店舗様へ少しでも助けになりたい。スマートグループはお客様の「困った」に迅速に対応しベストなご提案をさせていただきます。</p>
+        <h2 class="business-show-panel-header__title font-heavy scroll-up">時代の移り変わりに合わせて変化する、<br class="pc-on-s">店舗ビジネスに対応した「<span style="color:#086E8A;">課題解決型</span>」サービスのご提供</h2>
+        <p class="business-show-panel-header__text t-center font-heavy scroll-up">新時代の集客方法、市場自由化によるコスト削減、IoTやICTを活用した業務効率化、補助金などの施策案など、店舗に求められる課題は、利便性が増すごとに比例して増えていきます。 そんな店舗様へ少しでも助けになりたい。スマートグループはお客様の「困った」に迅速に対応しベストなご提案をさせていただきます。</p>
     </div>
 </section>
 
 
 <section class="business-show-panel-icons">
     <div class="container-960">
-        <ul class="business-show-panel-icons--ul d-grid">
+        <ul class="business-show-panel-icons--ul d-grid scroll-up">
             <li class="business-show-panel-icons--li">
                 <div class="business-show-panel-icons__img flex-ce">
                     <picture>
@@ -55,7 +55,7 @@
 <section class="business-show-cards">
     <div class="business-show-cards__inner ">
         <ul class="business-show-cards--ul d-grid">
-            <li class="business-show-cards--li ">
+            <li class="business-show-cards--li scroll-up">
                 <div class="business-show-cards__contents">
                     <p class="business-show-cards__sub-title font-bold flex-ce">省エネコンサル･省エネ設備販売</p>
                     <h2 class="business-show-cards__title font-heavy">電気代はもっとデジタルに。そしてスマートに。</h2>
@@ -68,7 +68,7 @@
                     </picture> 
                 </div>
             </li>
-            <li class="business-show-cards--li business-show-cards--li--reverse">
+            <li class="business-show-cards--li business-show-cards--li--reverse scroll-up">
                 <div class="business-show-cards__contents">
                     <p class="business-show-cards__sub-title font-bold flex-ce">ITコンサルティング事業</p>
                     <h2 class="business-show-cards__title font-heavy">時代を生き抜くため、最新情報で幅広いご提案！</h2>
@@ -84,7 +84,7 @@
                     </picture> 
                 </div>
             </li>
-            <li class="business-show-cards--li ">
+            <li class="business-show-cards--li scroll-up">
                 <div class="business-show-cards__contents">
                     <p class="business-show-cards__sub-title font-bold flex-ce">テレアポ代行事業</p>
                     <h2 class="business-show-cards__title font-heavy">協業募集！御社のアポ取らせてください！</h2>
@@ -97,7 +97,7 @@
                     </picture> 
                 </div>
             </li>
-            <li class="business-show-cards--li business-show-cards--li--reverse">
+            <li class="business-show-cards--li business-show-cards--li--reverse scroll-up">
                 <div class="business-show-cards__contents">
                     <p class="business-show-cards__sub-title font-bold flex-ce">テレワーク事業</p>
                     <h2 class="business-show-cards__title font-heavy">100名以上が在籍！在宅アポインター全国稼働中！</h2>

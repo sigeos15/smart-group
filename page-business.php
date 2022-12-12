@@ -12,8 +12,8 @@ get_header();
 
 <section class="business-group">
     <div class="container-m">
-        <h2 class="business-group__title font-heavy t-center">スマートグループの事業一覧</h2>
-        <ul class="business-group--ul d-grid">
+        <h2 class="business-group__title font-heavy t-center scroll-up">スマートグループの事業一覧</h2>
+        <ul class="business-group--ul d-grid scroll-up">
             <li class="business-group--li">
                 <a href="<?php echo site_url('/business-show/?panel=telecom'); ?>">
                     <div class="business-group__img position-r">
@@ -56,7 +56,7 @@ get_header();
 
 <section class="business-group business-group--pattern2">
     <div class="container-m">
-        <ul class="business-group--ul d-grid">
+        <ul class="business-group--ul d-grid scroll-up">
             <li class="business-group--li">
                 <a href="https://www.instagram.com/smartgroup.co.ltd.all/" target="_blank">
                     <div class="business-group__img position-r">

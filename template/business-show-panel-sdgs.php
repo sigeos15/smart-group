@@ -1,7 +1,7 @@
 <section class="business-show-panel-header">
     <div class="business-show-panel-header__inner margin-center">
-        <h2 class="business-show-panel-header__title font-heavy">エネルギーをみんなに。そして住みやすい<span style="color:#086E8A;">クリーンなまちづくり</span>を。</h2>
-        <p class="business-show-panel-header__text t-center font-heavy">17の目標のうち<br>
+        <h2 class="business-show-panel-header__title font-heavy scroll-up">エネルギーをみんなに。そして住みやすい<span style="color:#086E8A;">クリーンなまちづくり</span>を。</h2>
+        <p class="business-show-panel-header__text t-center font-heavy scroll-up">17の目標のうち<br>
 「7．エネルギーをみんなに。そしてクリーンに」「11.住み続けれるまちづくりを」<br>
 スマートグループでは特にこの２つを目標に掲げ、あらゆる活動をしています。<br>
 温暖化・再エネ・CO2削減などの環境問題について深く学び、実行に移すことを大切にしています。<br>
@@ -14,7 +14,7 @@
 
 <section class="business-show-panel-icons">
     <div class="container-960">
-        <ul class="business-show-panel-icons--ul d-grid">
+        <ul class="business-show-panel-icons--ul d-grid scroll-up">
             <li class="business-show-panel-icons--li">
                 <div class="business-show-panel-icons__img flex-ce">
                     <picture>
@@ -43,7 +43,7 @@
 <section class="business-show-cards">
     <div class="business-show-cards__inner ">
         <ul class="business-show-cards--ul d-grid">
-            <li class="business-show-cards--li ">
+            <li class="business-show-cards--li scroll-up">
                 <div class="business-show-cards__contents">
                     <p class="business-show-cards__sub-title font-bold flex-ce">社内イベント（プロッギング）</p>
                     <h2 class="business-show-cards__title font-heavy">プロッギングで「住み続けれるまちづくりを」</h2>
@@ -56,7 +56,7 @@
                     </picture> 
                 </div>
             </li>
-            <li class="business-show-cards--li business-show-cards--li--reverse">
+            <li class="business-show-cards--li business-show-cards--li--reverse scroll-up">
                 <div class="business-show-cards__contents">
                     <p class="business-show-cards__sub-title font-bold flex-ce">クリーンエナジー（省エネコンサル）</p>
                     <h2 class="business-show-cards__title font-heavy">デジタルeブレーカーで「エネルギーをみんなに。そしてクリーンに」</h2>
