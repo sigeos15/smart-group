@@ -109,6 +109,12 @@
             background-image: url(./../images/group-companies-header-bg-pc.png);
         }
     }
+    &.recruit{
+        background-image: url(./../images/recruit-header-bg-sm.png);
+        @include tb-s{
+            background-image: url(./../images/recruit-header-bg-pc.png);
+        }
+    }
 
     &__title{
         font-size: 40px;

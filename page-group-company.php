@@ -10,20 +10,20 @@ get_header();
 <?php echo get_template_part('/inc/breadcrumb', null, 'pc-on-s'); ?>
 
 <section class="gp-cp-header">
-    <h2 class="gp-cp-header__title font-bold t-center">一般社団法人Amour（アムール）</h2>
-    <p class="gp-cp-header__text font-bold t-center">障がいサービス事業 就労継続支援A型</p>
+    <h2 class="gp-cp-header__title font-bold t-center load-fade">一般社団法人Amour（アムール）</h2>
+    <p class="gp-cp-header__text font-bold t-center load-fade">障がいサービス事業 就労継続支援A型</p>
 </section>
 
 <section class="gp-cp-logo flex-ce">
     <picture >
         <source srcset="<?php echo get_theme_file_uri('/build/images/gp-cp-logo-pc.svg') ?>" media="(min-width: 960px)">
-        <img class="" src="<?php echo get_theme_file_uri('/build/images/gp-cp-logo-sm.svg') ?>" alt="一般社団法人Amour（アムール）">
+        <img class="load-fade" src="<?php echo get_theme_file_uri('/build/images/gp-cp-logo-sm.svg') ?>" alt="一般社団法人Amour（アムール）">
     </picture> 
 </section>
 
 <section class="gp-cp-about">
-    <div class="container-m">
-        <h2 class="gp-cp-about__title font-bold">Amourとは</h2>
+    <div class="container-m load-fade">
+        <h2 class="gp-cp-about__title font-bold ">Amourとは</h2>
         <p class="gp-cp-about__text">アムール尼崎は、兵庫県尼崎市に2022年12月にオープンする大阪・兵庫エリアで初めて「電話発信業務」を取り入れた就労継続支援A型事業所です。「Amour＝愛の溢れた」丁寧なキャリアプラン作成を信条とし、面談・プラン修正を繰り返しながら、利用者様ご自身が納得し「これこそが自分の仕事だ」と思える仕事を見つけていただくまで、とことんサポートいたします。</p>
         <ul class="gp-cp-about__imgs d-grid">
             <li class="gp-cp-about__imgs__img">

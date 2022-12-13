@@ -1,0 +1,390 @@
+@use '../../mixin/mixin' as *;
+@use '../../setting/setting' as *;
+
+.recruit-header{
+    position: relative;
+    padding: 120px 0 80px;
+    background-color: $white;
+    @include pc-s{
+        padding: 100px 0 0;
+        background-color: transparent;
+    }
+    &::before{
+        position: absolute;
+        content: '';
+        display: block;
+        width: 100%;
+        aspect-ratio: 1400 / 630;
+        max-height: 630px;
+        background-color: $white;
+        opacity: 0;
+        top: 0;
+        left: 0;
+        @include pc-s{
+            opacity: 1;
+        }
+    }
+
+    &__inner{
+        position: relative;
+        z-index: 5;
+        width: vw(374, 414);
+        max-width: 1210px;
+        @include pc-s{
+            width: vw(1210, 1400);
+            transform: translateX(calc(55 / 1400 * 100%));
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+    }
+
+    &__img{
+        margin-left: auto;
+        width: vw(324, 414);
+        margin-bottom: 50px;
+        @include pc-s{
+            width: vw(660, 1400);
+            max-width: 660px;
+            margin-bottom: 0;
+            flex-shrink: 0;
+            margin-left: 30px;
+        }
+    }
+
+    &__body{
+        @include pc-s{
+            max-width: 480px;
+        }
+    }
+
+    &__title{
+        color: $blue;
+        font-size: 32px;
+        letter-spacing: .075em;
+        margin-bottom: 40px;
+        @include pc-s{
+            font-size: 45px;
+        }
+    }
+    &__text{
+        font-size: 14px;
+        letter-spacing: .075em;
+        line-height: 1.75;
+        margin-bottom: 60px;
+        @include pc-s{
+            font-size: 16px;
+            font-weight: 900;
+        }
+        &--span{
+            background: linear-gradient(to top,#1CD7FE 0%, #1CD7FE 25%, transparent 26%, transparent 100%);
+        }
+    }
+    &__link{
+        color: #888888;
+        font-size: 14px;
+        letter-spacing: .075em;
+        line-height: 1.75;
+        vertical-align: middle;
+        &--asset{
+            margin-left: 10px;
+        }
+    }
+
+}
+
+.recruit-switch{
+    width: vw(374, 414);
+    max-width: 712px;
+    padding-top: 80px;
+    @include pc-s{
+        padding-top: 100px;
+    }
+
+    &__title{
+        margin: 0 auto 60px;
+    }
+
+    &--ul{
+        gap: 0 6px;
+        grid-template-columns: repeat(auto-fit, calc((100% - 6px) / 2));
+        @include pc-s{
+            gap: 0 40px;
+            grid-template-columns: repeat(auto-fit, calc((100% - 40px) / 2));
+        }
+    }
+
+    &--li{
+        border-radius: 3px;
+        font-size: 13px;
+        letter-spacing: .04em;
+        height: 48px;
+        cursor: pointer;
+        transition: $transition01;
+        border: 1px solid #001522;
+        background-color: $white;
+        &.is-active,
+        &:hover{
+            background-color: $blue;
+            color: $white;
+        }
+        @include pc-s{
+            font-size: 18px;
+            height: 78px;
+        }
+    }
+}
+
+
+.recruit-panel{
+    margin-top: -24px;
+    background-color: $white;
+    max-width: 1100px;
+    padding: 108px 0 80px;
+    @include pc-s{
+        margin-top: -40px;
+    }
+
+    &--ul{
+        width: vw(374,414);
+        max-width: 940px;
+    }
+
+    &__title{
+        font-size: 18px;
+        margin-bottom: 20px;
+        letter-spacing: .075em;
+        line-height: 1.67;
+        @include pc-s{
+            font-size: 16px;
+            margin-bottom: 16px;
+        }
+    }
+    &__text{
+        font-size: 14px;
+        margin-bottom: 32px;
+        letter-spacing: .075em;
+        line-height: 1.67;
+        @include pc-s{
+            font-size: 15px;
+            margin-bottom: 40px;
+        }
+    }
+
+    &__contents{
+        gap: 15px 0;
+        margin-bottom: 40px;
+        @include pc-s{
+            gap: 40px 0;
+        }
+        &--li{
+            background-color: #F6F6F6;
+            padding: 24px calc(24 / 374 * 100%) 16px;
+            @include pc-s{
+                padding: 40px calc(40 / 940 * 100%);
+            }
+        }
+        &__title{
+            color: #2B4285;
+            font-size: 18px;
+            letter-spacing: .075em;
+            margin-bottom: 15px;
+            @include pc-s{
+                font-size: 24px;
+                margin-bottom: 24px;
+            }
+        }
+        &__text{
+            font-size: 14px;
+            line-height: 1.67;
+            letter-spacing: .075em;
+            @include pc-s{
+                font-size: 15px;
+            }
+        }
+    }
+
+    &__conditions{
+        &__title{
+            padding-left: 20px;
+            font-size: 18px;
+            color: #2B4285;
+            position: relative;
+            margin-bottom: 16px;
+            &::before{
+                position: absolute;
+                content: '';
+                top: 50%;
+                left: 0;
+                transform: translate(0, -50%);
+                border-radius: 50%;
+                border: 3px solid #2B4285;
+                width: 12px;
+                height: 12px;
+            }
+            @include pc-s{
+                font-size: 24px;
+                margin-bottom: 24px;
+            }
+        }
+
+        .table{
+            margin-bottom: 80px;
+            & th{
+                background-color: #E7F2FA;
+                color: #2B4285;
+            }
+        }
+    }
+
+    .gp-cp-about__btn{
+        background-color: #086E8A;
+        &:hover{
+            background-color: #1888A7;
+        }
+    }
+}
+
+
+.recruit-member{
+    padding: 80px 0;
+    margin-bottom: 160px;
+    overflow: hidden;
+    @include pc-s{
+        margin-bottom: 0;
+        padding: 120px 0 240px;
+    }
+
+    &__title{
+        font-size: 22px;
+        margin-bottom: 4px;
+        @include pc-s{
+            font-size: 32px;
+        }
+    }
+    &__sub-title{
+        font-size: 14px;
+        letter-spacing: .2em;
+        margin-bottom: 40px;
+        @include pc-s{
+            font-size: 20px;
+            margin-bottom: 60px;
+        }
+    }
+
+    .container-m{
+        width: 100%;
+        position: relative;
+        &::before{
+            z-index: 0;
+            content: '';
+            display: block;
+            position: absolute;
+            top: 80px;
+            left:0;
+            margin: 0 calc(50% - 50vw);
+            width: 100vw;
+            height: 100%;
+            background: linear-gradient(80deg, #6EE2F5, #6454F0);
+            @include pc-s{
+                aspect-ratio: 1400 / 1356;
+                max-height: 1356px;
+            }
+        }
+    }
+
+    &--ul{
+        gap: 40px 0;
+        position: relative;
+        z-index: 5;
+        max-width: 100%;
+        @include pc-s{
+            width: vw(1100, 1400);
+            margin: 0 auto;
+            gap: 42px 30px;
+            grid-template-columns: repeat(auto-fit, calc((100% - 30px) / 2));
+        }
+    }
+
+    &--li{
+    }
+
+    &__img{
+        width: vw(346, 414);
+        @include pc-s{
+            width: calc(434 / 535 * 100%);
+            max-width: 434px;
+        }
+    }
+
+    &__body{
+        width: vw(376, 414);
+        box-shadow: 2px 4px 10px rgba($black, .3);
+        padding: 32px 0;
+        background-color: $white;
+        margin-left: auto;
+        margin-top: -105px;
+        position: relative;
+        z-index: 5;
+        @include pc-s{
+            width: calc(474 / 535 * 100%);
+            max-width: 474px;
+            min-height: 299px;
+        }
+        &__inner{
+            width: calc(313 / 376 * 100%);
+            position: relative;
+            &::before{
+                content: url(./../images/recruit-member-body-asset-sm.svg);
+                position: absolute;
+                top: 0;
+                right: 0;
+                width: 100px;
+                height: 80px;
+            }
+            @include pc-s{
+                width: calc(410 / 474 * 100%);
+                max-width: 410px;
+            }
+        }
+        &__name-top{
+            color: #7A7A7A;
+            line-height: 1;
+        }
+        &__name{
+            color: #404040;
+            font-size: 28px;
+            line-height: 1.67;
+            margin-bottom: 6px;
+            @include pc-s{
+                margin-bottom: 2px;
+            }
+        }
+        &__name-bottom{
+            color: $blue;
+            font-size: 13px;
+            letter-spacing: .135em;
+            line-height: 1;
+            margin-bottom: 33px;
+            position: relative;
+            &::before{
+                content: '';
+                display: block;
+                width: 40px;
+                height: 1px;
+                background-color: #CCCCCC;
+                position: absolute;
+                left: 0;
+                bottom: -16px;
+            }
+            @include pc-s{
+                margin-bottom: 37px;
+            }
+        }
+        &__text{
+            font-size: 15px;
+            line-height: 2;
+        }
+    }
+}

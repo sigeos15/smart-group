@@ -65,7 +65,7 @@
                     </a>
                 </li>
                 <li class="footer__top--li">
-                    <a href="" class="footer__top__link d-block" target="_blank">
+                    <a href="https://smart-farm.store/" class="footer__top__link d-block" target="_blank">
                         <div class="footer__top__img flex-ce">
                             <picture >
                                 <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img4-pc.svg') ?>" media="(min-width: 960px)">

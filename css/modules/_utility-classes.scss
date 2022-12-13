@@ -321,7 +321,7 @@ animetion
     visibility: hidden;
     transition: all 1s;
 }
-.load-fade.is-show {
+.load-fade.is-load-show {
     opacity: 1;
     visibility: visible;
 }
@@ -333,7 +333,7 @@ animetion
     transform: translateY(50px);
     transition: all 1s;
 }
-.scroll-up.is-show {
+.scroll-up.is-scroll-show{
     opacity: 1;
     visibility: visible;
     transform: translateY(0px);

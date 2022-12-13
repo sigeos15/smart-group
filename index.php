@@ -186,17 +186,17 @@
 </section>
 
 
-<section class="recruit">
+<section class="home-recruit">
   <div class="container-m">
     <div class="home-section-title scroll-up">
       <p class="home-section-title__sub-title">採用情報</p>
       <h2 class="home-section-title__h2">RECRUIT</h2>
     </div>
 
-    <div class="recruit__warpper scroll-up">
-      <p class="recruit__title font-bold">ともに成長を<br>目指す皆さまへ。</p>
-      <ul class="recruit--ul">
-        <li class="recruit--li">
+    <div class="home-recruit__warpper scroll-up">
+      <p class="home-recruit__title font-bold">ともに成長を<br>目指す皆さまへ。</p>
+      <ul class="home-recruit--ul">
+        <li class="home-recruit--li">
           <a href="<?php echo site_url('/recruit/#'); ?>" >
             <picture>
                 <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img1-pc.png') ?>" media="(min-width: 960px)">
@@ -204,7 +204,7 @@
             </picture> 
           </a>
         </li>
-        <li class="recruit--li">
+        <li class="home-recruit--li">
           <a href="<?php echo site_url('/recruit/#'); ?>" >
             <picture>
                 <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img2-pc.png') ?>" media="(min-width: 960px)">
