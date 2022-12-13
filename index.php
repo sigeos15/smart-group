@@ -153,6 +153,38 @@
   </div>
 </section>
 
+<section class="cp-info">
+  <div class="cp-info__inner margin-center">
+    <div class="container-m">
+      <div class="home-section-title scroll-up">
+        <p class="home-section-title__sub-title">スマートグループのこと</p>
+        <h2 class="home-section-title__h2">Company info</h2>
+      </div>
+    </div>
+    <div class="cp-info__img">
+      <picture >
+          <source srcset="<?php echo get_theme_file_uri('/build/images/cp-info-img-sm.png') ?>" media="(min-width: 960px)">
+          <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/cp-info-img-sm.png') ?>" alt="smart group">
+      </picture> 
+    </div>
+    <div class="cp-info__body">
+      <div class="cp-info__body__inner margin-center">
+        <h2 class="cp-info__title font-bold color-white">時代に適したサービスを、<br>時代に適した提案方法で。</h2>
+        <p class="cp-info__text color-white">常にお客様目線で数あるサービスからベストな提案を徹底する。<br>
+そしてサービスを通して環境問題や経済状況の逆境や復興に貢献し店舗様を全力で応援サポート。<br>
+スマートな世の中を実現させる会社。</p>
+        <a href="<?php echo site_url('/business'); ?>" class="our-business__btn flex-ce font-bold font-multi-display color-white">
+          MORE
+          <span class="our-business__btn--asset pc-none-s"><svg xmlns="http://www.w3.org/2000/svg" width="8.535" height="13" viewBox="0 0 8.535 13">
+              <path id="パス_156553" data-name="パス 156553" d="M1.517,58.65,6.5,63.955l4.983-5.305L13,60.265l-6.5,6.92L0,60.265Z" transform="translate(-58.65 13) rotate(-90)" fill="#fff"></path>
+            </svg>
+            </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="recruit">
   <div class="container-m">

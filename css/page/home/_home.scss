@@ -245,6 +245,93 @@
     }
 }
 
+.cp-info{
+    @include pc-s{
+        padding: 160px 0 80px;
+    }
+    &__inner{
+        max-width: 1400px;
+    }
+
+    .home-section-title{
+        margin-bottom: 20px;
+        @include pc-s{
+            margin-bottom: 60px;
+        }
+    }
+
+    &__img{
+        max-width: 1320px;
+        & img{
+            aspect-ratio: 132 / 72;
+        }
+        @include pc-s{
+            width: vw(1320, 1440);
+        }
+    }
+
+    &__body{
+        background-color: #001522;
+        box-shadow: 2px 4px 30px rgba(#001522, .96);
+        padding: 80px 0;
+        position: relative;
+        z-index: 5;
+        &__inner{
+            width: vw(374, 414);
+            max-width: 788px;
+            @include pc-s{
+                width: calc(788 / 1250 * 100%);
+                margin: 0;
+            }
+        }
+        @include pc-s{
+            padding: 180px 0 180px 156px;
+            width: vw(1250, 1440);
+            max-width: 1250px;
+            margin-left: auto;
+            margin-top: -448px;
+        }
+    }
+
+    &__title{
+        font-size: 26px;
+        letter-spacing: .075em;
+        line-height: 1.65;
+        margin-bottom: 62px;
+        position: relative;
+        &::before{
+            content: '';
+            display: block;
+            width: 54px;
+            height: 2px;
+            background-color: $white;
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+        }
+        @include pc-s{
+            font-size: 36px;
+            margin-bottom: 50px;
+        }
+    }
+
+    &__text{
+        line-height: 2;
+        letter-spacing: .075em;
+        margin-bottom: 80px;
+        @include pc-s{
+            font-size: 16px;
+            margin-bottom: 52px;
+        }
+    }
+
+    .our-business__btn{
+        border-color: white;
+        &::before {
+            background-color: #FFFFFF;
+        }
+    }
+}
 
 .recruit{
     padding: 80px 0;
