@@ -1,0 +1,147 @@
+@use '../../mixin/mixin' as *;
+@use '../../setting/setting' as *;
+
+
+.gp-cp-header{
+    padding: 120px 0 40px;
+    @include pc-s{
+        padding: 80px 0 48px;
+    }
+
+    &__title{
+        font-size: 20px;
+        margin-bottom: 31px;
+        position: relative;
+        color: $navy2;
+        &::before{
+            content: '';
+            display: block;
+            width: 40px;
+            height: 1px;
+            background-color: #333333;
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translate(-50%,0);
+        }
+        @include pc-s{
+            font-size: 29px;
+        }
+    }
+}
+
+.gp-cp-logo{
+    background-color: $white;
+    padding: 100px 0;
+}
+
+.gp-cp-about{
+    padding: 80px 0;
+    background-color: #FFFAF2;
+
+    &__title{
+        font-size: 29px;
+        margin-bottom: 20px;
+        @include pc-s{
+            text-align: center;
+        }
+    }
+    &__text{
+        letter-spacing: .075em;
+        line-height: 2;
+        margin-bottom: 40px;
+        @include pc-s{
+            text-align: center;
+            margin-bottom: 60px;
+        }
+    }
+    &__imgs{
+        gap: 20px 0;
+        margin-bottom: 40px;
+        @include pc-s{
+            gap: 0 40px;
+            grid-template-columns: repeat(auto-fit, calc((100% - 40px) / 2));
+            margin-bottom: 60px;
+        }
+    }
+    &__bottom-text{
+        position: relative;
+        margin-bottom: 70px;
+
+        &::before{
+            position: absolute;
+            top: 10px;
+            right: -10px;
+            content: '';
+            display: block;
+            z-index: 0;
+            width: vw(374,414);
+            max-width: 1090px;
+            height: 100%;
+            background-color: #EC6700;
+            @include pc-s{
+                right: 0;
+                width: calc(1090 / 1100 * 100%);
+            }
+        }
+        &__wrapper{
+            background-color: $white;
+            padding: 40px 0;
+            width: vw(374,414);
+            max-width: 1090px;
+            position: relative;
+            z-index:5;
+            margin-right: auto;
+            @include pc-s{
+                width: calc(1090 / 1100 * 100%);
+            }
+        }
+        &__inner{
+            width: vw(342, 414);
+            max-width: 100%;
+        }
+        &--title{
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+        &--text{
+            letter-spacing: .075em;
+            line-height: 2;
+            @include pc-s{
+                text-align: center;
+            }
+        }
+    }
+
+    &__btn{
+        letter-spacing: .08em;
+        background-color: #FCA200;
+        width: vw(320, 414);
+        height: 64px;
+        border-radius: 3px;
+        position: relative;
+        transition: $transition01;
+        &::before{
+            content: '';
+            display: block;
+            width: 24px;
+            height: 1px;
+            background-color: $white;
+            position: absolute;
+            top: 50%;
+            right: 20px;
+            transform: translate(0, -50%);
+            transition: $transition01;
+        }
+        &:hover{
+            background-color: #FFB42D;
+            &::before{
+                width: 80px;
+                right: -36px;
+            }
+        }
+        @include pc-s{
+            width: 320px;
+        }
+    }
+}
