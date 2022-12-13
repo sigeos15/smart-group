@@ -97,6 +97,12 @@
             background-image: url(./../images/sdgs-header-bg-pc.png);
         }
     }
+    &.company{
+        background-image: url(./../images/company-header-bg-sm.png);
+        @include tb-s{
+            background-image: url(./../images/company-header-bg-pc.png);
+        }
+    }
 
     &__title{
         font-size: 40px;
@@ -119,4 +125,86 @@ is tab切り替え
 }
 .js-panel.is-show{
     display:block;
+}
+
+
+/**********
+table
+***********/
+.table{
+    width: 100%;
+    border-collapse: collapse;
+
+    & tr{
+        border-top: solid 1px $navy;
+        border-bottom: solid 1px $navy;
+        display: flex;
+        margin: 0 0 -1px;
+    }
+
+    & th{
+        width: calc( 118 / 374 * 100%);
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 28px 0 27px;
+        font-size: 14px;
+        font-weight: bold;
+        background-color: #EDEFF1;
+        @include pc-s{
+            width: 180px;
+            font-size: 16px;
+        }
+    }
+
+    & td{
+        width: 100%;
+        font-size: 14px;
+        line-height: 1.75;
+        padding: 28px 24px 27px;
+        @include pc-s{
+            padding: 30px;
+        }
+    }
+}
+
+
+/**********
+text-contents
+***********/
+.text-contents{
+    &__title{
+        color: $navy;
+        font-size: 20px;
+        letter-spacing: .075em;
+        padding-left: 16px;
+        border-left:5px solid $navy;
+        margin-bottom: 32px;
+    }
+    &__text{
+        font-size: 14px;
+        letter-spacing: .075em;
+        line-height: 2;
+        margin-bottom: 32px;
+    }
+    &__imgs{
+        display: grid;
+        gap: 20px;
+        &__img{
+            width: 100%;
+        }
+        @include pc-s{
+            gap: 24px 32px;
+            grid-template-columns: repeat(auto-fit, calc((100% - 32px) / 2));
+        }
+    }
+
+    &__img{
+        & img {
+            @include pc-s{
+                aspect-ratio: 960 / 309;
+            }
+        }
+    }
 }
