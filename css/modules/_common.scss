@@ -220,3 +220,70 @@ text-contents
         }
     }
 }
+
+
+/**********
+contact-header
+***********/
+.contact-header{
+    padding: 55px 0 80px;
+    @include pc-s{
+        padding: 0 0 100px;
+    }
+
+    &__text{
+        font-size: 14px;
+        letter-spacing: .09em;
+        line-height: 2;
+        margin: 40px 0 60px;
+        @include pc-s{
+            margin: 40px 0 56px;
+        }
+    }
+
+    &--ul{
+        gap: 32px 0;
+        @include pc-s{
+            gap: 0 40px;
+            grid-template-columns: repeat(auto-fit, calc((100% - 40px) / 2));
+        }
+    }
+
+    &--li{
+
+    }
+
+    &__btn{
+        background-color: $white;
+        height: 114px;
+        border-radius: 3px;
+        transition: $transition01;
+        & circle,
+        & path{
+            transition: $transition01;
+        }
+        &:hover{
+            background-color: $navy;
+            & circle,
+            & path{
+                fill: $white;
+            }
+            #tell-path,
+            #mail-path{
+                fill: $navy;
+            }
+        }
+    }
+}
+
+
+.contact-title{
+    padding-left: 10px;
+    border-left: $navy;
+    letter-spacing: .02em;
+    font-weight: bold;
+    line-height: 1.75;
+    margin-bottom: 10px;
+    font-size: 16px;
+    border-left: 4px solid $navy;
+}

@@ -1,0 +1,348 @@
+@use '../../mixin/mixin' as *;
+@use '../../setting/setting' as *;
+
+.contact-tab{
+    max-width: 712px;
+    width: vw(360, 414);
+    &--ul{
+        gap: 0 8px;
+        grid-template-columns: repeat(auto-fit, calc((100% - 8px) / 2));
+
+        @include pc-s{
+            gap: 0 40px;
+            grid-template-columns: repeat(auto-fit, calc((100% - 40px) / 2));
+        }
+    }
+
+    &--li{
+        cursor: pointer;
+        border: 1px solid $navy2;
+        border-radius: 3px;
+        background-color: $white;
+        transition: $transition01;
+        height: 68px;
+        & a{
+            color: $navy2;
+            font-size: 13px;
+            letter-spacing: .04em;
+        }
+        &.is-active,
+        &:hover{
+            background-color: $navy2;
+            & a{
+                color: $white;
+            }
+        }
+        @include pc-s{
+            height: 78px;
+            & a{
+                font-size: 18px;
+            }
+        }
+    }
+
+    &--recruit-ul{
+
+    }
+
+    &--recruit-li{
+        &:not(&:last-of-type){
+            margin-bottom: 40px;
+        }
+        .contact-title{
+
+        }
+    }
+}
+
+
+.contact-panel{
+    margin-top: -41px;
+    border-radius: 3px;
+    background-color: $white;
+    padding: 108px 0 80px;
+    @include pc-s{
+        margin-top: -51px;
+        width: vw(1100, 1400);
+        max-width: 1100px;
+    }
+
+    .container-940{
+        @include pc-s{
+            width: vw(940, 1400);
+        }
+    }
+
+    &__inner{
+        margin: 0 auto;
+        width: vw(374, 414);
+        max-width: 766px;
+        @include pc-s{
+            width: vw(766,1100);
+        }
+    }
+
+    & p ,
+    & label{
+        color: #404040;
+    }
+
+    &__top-text{
+        margin-bottom: 32px;
+        font-size: 14px;
+        letter-spacing: .075em;
+        line-height: 1.67;
+        @include pc-s{
+            margin-bottom: 40px;
+            letter-spacing: .04em;
+        }
+    }
+
+    &--ul{
+        margin-bottom: 40px;
+    }
+
+    &--li{
+        &:not(&:last-of-type){
+            border-bottom: 1px solid #DDDDDD;
+        }
+        @include pc-s{
+            padding: 10px 0;
+            .contact-panel__inner{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                &.start{
+                    align-items: flex-start;
+                }
+            }
+        }
+    }
+
+    &__from-header{
+        padding-top: 16px;
+        & p{
+            &:last-of-type{
+                display: none;
+            }
+        }
+        @include pc-s{
+            padding-top: 0;
+            width: 264px;
+            flex-shrink: 0;
+            margin-right: 30px;
+        }
+        &__label{
+            font-size: 14px;
+            letter-spacing: .04em;
+            @include pc-s{
+                font-size: 16px;
+            }
+        }
+        &__required{
+            border-radius: 3px;
+            width: 40px;
+            height: 21px;
+            font-size: 12px;
+            letter-spacing: .032em;
+            @include pc-s{
+                width: 52px;
+                height: 24px;
+                font-size: 14px;
+            }
+            &.on{
+                color: $white;
+                background-color: $navy2;
+            }
+            &.off{
+                color: #404040;
+                border: 1px solid #404040;
+            }
+        }
+    }
+
+    &__input-wrapper{
+        padding: 10px 0 15px;
+        @include pc-s{
+            padding: 0;
+            width: calc(422/ 766 * 100%);
+            max-width: 422px;
+        }
+    }
+
+    &__radio-wrapper{
+        .mwform-radio-field{
+            &:not(&:last-of-type){
+                margin-right: 30px;
+            }
+        }
+    }
+
+
+    &--tri-ul{
+        gap: 10px 0;
+    }
+    &__input-tri-input{
+        display: inline-block;
+        & input {
+            width: 100%;
+        }
+        &:first-of-type{
+            width: calc((100% - 30px - 160px));
+            max-width: 242px;
+        }
+        &:not(&:first-of-type){
+            width: calc((100% - 183px - 20px) / 2 );
+            max-width: 80px;
+            margin-left: 10px;
+        }
+    }
+
+    & input,
+    & textarea {
+        &:not(&[type="radio"]){
+            outline: none;
+            width: 100%;
+            border: 1px solid #C5C5C5;
+            border-radius: 3px;
+            background-color: $white;
+            padding:10px;
+            font-size: 13px;
+            letter-spacing: .04em;
+            color: #555555;
+            transition: $transition01;
+            &::placeholder{
+                color: #CCCCCC;
+            }
+            &:focus{
+                border: 1px solid #C5C5C5;
+                background-color: #FAFAFA;
+            }
+        }
+    }
+
+    & input[type="radio"]{
+        display: none;
+        + span{
+            cursor: pointer;
+            padding-left: 22px;
+            position: relative;
+            font-size: 16px;;
+            &::before,
+            &::after{
+                content: "";
+                display: block; 
+                position: absolute;
+                transition:  $transition01;
+            }
+            &::before{
+                background-color: $white;
+                border-radius: 0%;
+                border: 1px solid #B7B7B7;
+                border-radius: 3px;;
+                width: 14px;
+                height: 14px;
+                transform: translateY(-50%);
+                top: 50%;
+                left: 0;
+            }
+            &::after{
+                border-bottom: 2px solid $white;
+                border-left: 2px solid $white;
+                opacity: 0;
+                height: 5px;
+                width: 7px;
+                transform: rotate(-45deg);
+                top: 8px;
+                left: 3px;
+            }
+        }
+        &:checked{
+            + span{
+                &::before{
+                    background-color: #007BFF;
+                }
+                &::after{
+                    opacity: 1;
+                }
+            }
+        }
+    }
+
+    &__input{
+        &--short-width{
+            max-width: 211px;
+        }
+        &--very-short{
+            width: 80px !important;
+            &:not(&:last-child){
+                margin-right: 10px;
+            }
+            @include pc-s{
+                max-width: 80px;
+            }
+        }
+    }
+
+    &__bottom-text{
+        margin-bottom: 40px;
+        font-size: 13px;
+        letter-spacing: .075em;
+        line-height: 1.67;
+        @include pc-s{
+            font-size: 14px;
+            margin-bottom: 40px;
+            letter-spacing: .04em;
+        }
+    }
+
+    &__link{
+        text-decoration: underline;
+        font-size: 14px;
+        margin-bottom: 40px;
+        letter-spacing: .04em;
+        color: $navy2;
+        @include pc-s{
+            font-size: 16px;
+            margin-bottom: 60px;
+        }
+    }
+
+    &__btn--wrapper{
+        position: relative;
+        width: vw(320, 414);
+        max-width: 576px;
+        &::before{
+            content: url(./../images/assets-arrow.svg);
+            position: absolute;
+            top: 50%;
+            right: 30px;
+            transform: translate(0, -50%);
+            transition: $transition01;
+            z-index:5;
+            pointer-events: none;
+        }
+        &:hover{
+            &::before{
+                transform: translate(10px, -50%);
+            }
+        }
+    }
+
+    & input[type="submit"],
+    &__btn{
+        display: block;
+        width: 100%;
+        height: 80px;
+        background-color: #086E8A !important;
+        border: none;
+        border-radius: 3px;
+        color: $white !important;
+        position: relative;
+        font-size: 16px;
+        cursor: pointer;
+        @include pc-s{
+            height: 64px;
+        }
+    }
+}
