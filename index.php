@@ -49,7 +49,7 @@
       <ul class="glide__slides">
           <li class="front-hero-slider__slide">
             <div class="front-hero-slider__interior">
-              <a href="" target="_blank">
+              <a href="https://www.instagram.com/smartgroup.co.ltd.all/" target="_blank">
                 <picture >
                     <source srcset="<?php echo get_theme_file_uri('/build/images/slide1-pc.png') ?>" media="(min-width: 960px)">
                     <img class="" src="<?php echo get_theme_file_uri('/build/images/slide1-pc.png') ?>" alt="smart group">
@@ -59,7 +59,7 @@
           </li>
           <li class="front-hero-slider__slide">
             <div class="front-hero-slider__interior">
-              <a href="" target="_blank">
+              <a href="https://smart-farm.store/" target="_blank">
                 <picture >
                     <source srcset="<?php echo get_theme_file_uri('/build/images/slide2-pc.png') ?>" media="(min-width: 960px)">
                     <img class="" src="<?php echo get_theme_file_uri('/build/images/slide2-pc.png') ?>" alt="smart group">
@@ -69,7 +69,7 @@
           </li>
           <li class="front-hero-slider__slide">
             <div class="front-hero-slider__interior">
-              <a href="" target="_blank">
+              <a href="<?php echo site_url('/recruit-contact'); ?>" >
                 <picture >
                     <source srcset="<?php echo get_theme_file_uri('/build/images/slide3-pc.png') ?>" media="(min-width: 960px)">
                     <img class="" src="<?php echo get_theme_file_uri('/build/images/slide3-pc.png') ?>" alt="smart group">
@@ -173,7 +173,7 @@
         <p class="cp-info__text color-white">常にお客様目線で数あるサービスからベストな提案を徹底する。<br>
 そしてサービスを通して環境問題や経済状況の逆境や復興に貢献し店舗様を全力で応援サポート。<br>
 スマートな世の中を実現させる会社。</p>
-        <a href="<?php echo site_url('/business'); ?>" class="our-business__btn flex-ce font-bold font-multi-display color-white">
+        <a href="<?php echo site_url('/company'); ?>" class="our-business__btn flex-ce font-bold font-multi-display color-white">
           MORE
           <span class="our-business__btn--asset pc-none-s"><svg xmlns="http://www.w3.org/2000/svg" width="8.535" height="13" viewBox="0 0 8.535 13">
               <path id="パス_156553" data-name="パス 156553" d="M1.517,58.65,6.5,63.955l4.983-5.305L13,60.265l-6.5,6.92L0,60.265Z" transform="translate(-58.65 13) rotate(-90)" fill="#fff"></path>
@@ -197,7 +197,7 @@
       <p class="home-recruit__title font-bold">ともに成長を<br>目指す皆さまへ。</p>
       <ul class="home-recruit--ul">
         <li class="home-recruit--li">
-          <a href="<?php echo site_url('/recruit/#'); ?>" >
+          <a href="<?php echo site_url('/recruit/?flag=telephone'); ?>" >
             <picture>
                 <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img1-pc.png') ?>" media="(min-width: 960px)">
                 <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/recruit-img1-sm.png') ?>" alt="">
@@ -205,7 +205,7 @@
           </a>
         </li>
         <li class="home-recruit--li">
-          <a href="<?php echo site_url('/recruit/#'); ?>" >
+          <a href="<?php echo site_url('/recruit/?flag=employee'); ?>" >
             <picture>
                 <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img2-pc.png') ?>" media="(min-width: 960px)">
                 <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/recruit-img2-sm.png') ?>" alt="">

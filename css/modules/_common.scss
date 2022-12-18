@@ -160,7 +160,8 @@ table
         display: flex;
         align-items: center;
         justify-content: center;
-        padding: 28px 0 27px;
+        text-align: center;
+        padding: 28px 16px 27px;
         font-size: 14px;
         font-weight: bold;
         background-color: #EDEFF1;
@@ -175,6 +176,8 @@ table
         font-size: 14px;
         line-height: 1.75;
         padding: 28px 24px 27px;
+        display: flex;
+        align-items: center;
         @include pc-s{
             padding: 30px;
         }

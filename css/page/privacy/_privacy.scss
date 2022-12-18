@@ -1,0 +1,57 @@
+@use '../../mixin/mixin' as *;
+@use '../../setting/setting' as *;
+
+
+.privacy{
+    &--ul{
+        gap: 60px 0;
+    }
+
+    &--li{
+
+    }
+
+    &__body{
+        background-color: $white;
+        border: 1px solid #C5C5C5;
+        padding: 24px 0;
+        @include pc-s{
+            padding: 60px 0;
+        }
+        &__inner{
+            width: vw(352, 414);
+            max-width: 980px;
+        }
+    }
+
+    .contact-title{
+        @include pc-s{
+            font-size: 20px;
+        }
+    }
+
+
+    &__title{
+        font-size: 14px;
+        margin-bottom: 24px;
+        color: #404040;
+        @include pc-s{
+            font-size: 28px;
+            margin-bottom: 31px;
+        }
+    }
+    &__text{
+        font-size: 14px;
+        line-height: 2;
+        color: #404040;
+        @include pc-s{
+            font-size: 16px;
+        }
+    }
+    &--inner-ul{
+        gap: 40px 0;
+        @include pc-s{
+            gap: 80px 0;
+        }
+    }
+}

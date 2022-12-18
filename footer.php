@@ -7,7 +7,7 @@
                     <span class="contact-us__title__h2--span d-block font-noto-sans-cjk-jp">お問い合わせはこちらから</span>
                     CONTACT US
                 </h2>
-                <a href="" class="contact-us__title__btn">
+                <a href="<?php echo site_url('/contact'); ?>" class="contact-us__title__btn">
                     <svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 82 82">
                     <path id="前面オブジェクトで型抜き_5" data-name="前面オブジェクトで型抜き 5" d="M41,82A41.011,41.011,0,0,1,25.041,3.221,41.011,41.011,0,0,1,56.96,78.777,40.744,40.744,0,0,1,41,82ZM17,40v4H53v7l16-9L53,33v7Z" transform="translate(0 0.001)" fill="#fff"/>
                     </svg>
@@ -32,7 +32,7 @@
         <section class="footer__top">
             <ul class="footer__top--ul d-grid">
                 <li class="footer__top--li">
-                    <a href="" class="footer__top__link d-block" target="_blank">
+                    <a href="https://www.instagram.com/smartgroup.co.ltd.all/" class="footer__top__link d-block" target="_blank">
                         <div class="footer__top__img footer__top__img--tra flex-ce">
                             <picture >
                                 <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img1-pc.svg') ?>" media="(min-width: 960px)">
@@ -43,7 +43,7 @@
                     </a>
                 </li>
                 <li class="footer__top--li">
-                    <a href="" class="footer__top__link d-block" target="_blank">
+                    <a href="<?php echo site_url('/recruit'); ?>" class="footer__top__link d-block" >
                         <div class="footer__top__img footer__top__img--tra footer__top__img--bg flex-ce">
                             <picture >
                                 <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img2-pc.svg') ?>" media="(min-width: 960px)">
@@ -107,7 +107,7 @@
                                 <a href="<?php echo site_url('/contact'); ?>" class="footer__bottom__right__nav__link">お問い合わせ</a>
                             </li>
                             <li class="footer__bottom__right__nav--li">
-                                <a href="<?php echo site_url('/privacy'); ?>" class="footer__bottom__right__nav__link">免責事項・プライバシーポリシー</a>
+                                <a href="<?php echo site_url('/privacy-policy'); ?>" class="footer__bottom__right__nav__link">免責事項・プライバシーポリシー</a>
                             </li>
                         </ul>
                     </nav>

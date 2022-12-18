@@ -58,5 +58,5 @@
             <td>定期的に社内イベントあり（スタッフ大好評）</td>
         </tr>
     </table>
-    <a class="gp-cp-about__btn flex-ce color-white font-bold margin-center" href="<?php echo site_url('/recruit-contact'); ?>" target="_blank">エントリーフォームへ</a>
+    <a class="gp-cp-about__btn flex-ce color-white font-bold margin-center" href="<?php echo site_url('/recruit-contact'); ?>" >エントリーフォームへ</a>
 </div>

@@ -1,5 +1,6 @@
 <?php
 get_header();
+
 ?>
 
 <?php echo get_template_part('/inc/page-header', null, [
@@ -42,17 +43,17 @@ get_header();
 <section class="recruit-switch margin-center ">
     <h2 class="recruit-switch__title t-center font-heavy t-center scroll-up">テレフォンアポインター／正社員<br>募集要項</h2>
     <ul class="recruit-switch--ul d-grid scroll-up">
-        <li class="recruit-switch--li font-bold flex-ce js-tab is-active">テレフォンアポインター</li>
-        <li class="recruit-switch--li font-bold flex-ce js-tab ">正社員</li>
+        <li class="recruit-switch--li font-bold flex-ce js-tab <?php echo $_GET['flag'] === 'telephone' ? 'is-active' : ''; ?> <?php echo $_GET['flag'] ?? 'is-active'; ?>">テレフォンアポインター</li>
+        <li class="recruit-switch--li font-bold flex-ce js-tab <?php echo $_GET['flag'] === 'employee' ? 'is-active' : ''; ?>">正社員</li>
     </ul>
 </section>
 
 <section class="recruit-panel margin-center">
     <ul class="recruit-panel--ul margin-center">
-        <li class="recruit-panel--li js-panel is-show scroll-up">
+        <li class="recruit-panel--li js-panel scroll-up <?php echo $_GET['flag'] === 'telephone' ? 'is-show' : ''; ?> <?php echo $_GET['flag'] ?? 'is-show'; ?>">
             <?php echo get_template_part('/template/recruit', 'telephone'); ?>
         </li>
-        <li class="recruit-panel--li js-panel scroll-up">
+        <li class="recruit-panel--li js-panel scroll-up <?php echo $_GET['flag'] === 'employee' ? 'is-show' : ''; ?>">
             <?php echo get_template_part('/template/recruit', 'employee'); ?>
         </li>
     </ul>
