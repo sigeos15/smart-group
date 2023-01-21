@@ -28,6 +28,10 @@
             font-size: 29px;
         }
     }
+
+    &__text{
+        line-height: 1.4286;
+    }
 }
 
 .gp-cp-logo{
@@ -48,10 +52,11 @@
     }
     &__text{
         letter-spacing: .075em;
-        line-height: 2;
+        line-height: 1.8;
         margin-bottom: 40px;
         @include pc-s{
             text-align: center;
+            line-height: 2;
             margin-bottom: 60px;
         }
     }
@@ -102,7 +107,7 @@
         }
         &--title{
             font-size: 22px;
-            margin-bottom: 20px;
+            margin-bottom: 30px;
         }
         &--text{
             letter-spacing: .075em;

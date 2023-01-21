@@ -25,14 +25,31 @@
     }
 
     .contact-title{
+        color:#001522;    
+        padding-left: 16px;
+        border-left: #404040;
+        letter-spacing: 0.02em;
+        font-weight: bold;
+        line-height: 1.45;
+        margin-bottom: 20px;
+        font-size: 20px;
+        border-left: 5px solid #002D44;
         @include pc-s{
+            padding-left: 16px;
+            border-left: #404040;
+            letter-spacing: 0.02em;
+            font-weight: bold;
+            line-height: 1.45;
+            margin-bottom: 20px;
             font-size: 20px;
+            border-left: 5px solid #002D44;
         }
     }
 
 
     &__title{
-        font-size: 14px;
+        font-size: 17px;
+        line-height: 1.4286;
         margin-bottom: 24px;
         color: #404040;
         @include pc-s{

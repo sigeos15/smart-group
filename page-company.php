@@ -11,7 +11,7 @@ get_header();
 
 <section class="cp-switch">
     <div class="container-m load-fade">
-        <h2 class="cp-switch__title t-center font-bold">ご挨拶</h2>
+        <h2 class="cp-switch__title t-center font-bold js-page-title">ご挨拶</h2>
         <ul class="cp-switch--ul d-grid">
             <li class="cp-switch--li font-bold flex-ce js-tab is-active">ご挨拶</li>
             <li class="cp-switch--li font-bold flex-ce js-tab ">会社概要</li>

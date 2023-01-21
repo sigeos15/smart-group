@@ -3,7 +3,7 @@
 
 
 .business-show-switch{
-    margin-top: 120px;
+    margin-top: 60px;
     padding: 40px 0;
     background-color: $white;
 
@@ -78,16 +78,21 @@
     &__title{
         font-size: 24px;
         letter-spacing: .075em;
-        line-height: 2;
+        line-height: 1.75;
         margin-bottom: 30px;
         @include pc-s{
+            line-height: 2;
             text-align: center;
         }
     }
     &__text{
         font-size: 14px;
         letter-spacing: .075em;
-        line-height: 1.71;
+        line-height: 1.75;
+        text-align: left;
+        @include pc-s{
+            text-align: center;
+        }
     }
 }
 
@@ -123,7 +128,7 @@
     &__text{
         color: $navy;
         font-size: 14px;
-        line-height: 1.67;
+        line-height: 1.5;
         @include pc-s{
             font-size: 17px;
         }
@@ -161,12 +166,14 @@
             gap: 0 70px;
             grid-template-columns: calc(480 / 1200 * 100%) calc(700 / 1200 * 100%);
         }
+        @media (min-width:1400px){
+            grid-template-columns: 480px 700px;
+        }
         &--reverse{
             @include pc-s{
                 margin-left: 0;
                 margin-right: auto;
                 grid-template-columns: calc(700 / 1200 * 100%) calc(480 / 1200 * 100%);
-
                 .business-show-cards__contents{
                     grid-column: 2 / 3;
                 }
@@ -174,6 +181,9 @@
                     grid-column: 1/2;
                     grid-row: 1/2;
                 }
+            }
+            @media (min-width:1400px){
+                grid-template-columns: 700px 480px;
             }
         }
     }
@@ -189,6 +199,7 @@
     &__title{
         font-size: 32px;
         letter-spacing: .075em;
+        line-height: 2;
         margin-bottom: 40px;
         color: $blue;
         @include pc-s{
@@ -204,6 +215,7 @@
         font-size: 14px;
         line-height: 1.79;
         margin-bottom: 32px;
+        color: #2B4285;
         @include pc-s{
             height: 44px;
             font-size: 16px;

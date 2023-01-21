@@ -2,6 +2,7 @@ class Panel{
     constructor(){
         this.tabs = document.querySelectorAll('.js-tab');
         this.panels = document.querySelectorAll('.js-panel');
+        this.title = document.querySelector('.js-page-title');
         this.event();
     }
 
@@ -20,6 +21,24 @@ class Panel{
         const arrayTabs = Array.prototype.slice.call(this.tabs);
         const panelIndex = arrayTabs.indexOf(el);
         this.panels[panelIndex].classList.add('is-show');
+        this.title.innerHTML = this.switchTitle(panelIndex);
+    }
+
+    switchTitle(index) {
+        switch (index) {
+            case 0:
+                return 'ご挨拶';
+            case 1:
+                return '会社概要';
+            case 2:
+                return '福利厚生';
+            case 3:
+                return '社内イベント';
+            case 4:
+                return 'アクセス';
+            default:
+                return 'ご挨拶';
+        }
     }
 }
 

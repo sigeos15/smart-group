@@ -30,6 +30,7 @@ tab
         height: 48px;
         border: 1px solid $navy;
         transition: $transition01;
+        color: #002D44;
         &:hover,
         &.is-active{
             background-color: $navy;
@@ -77,7 +78,8 @@ greeting
         text-align: center;
         margin-bottom: 80px;
         font-size: 22px;
-        line-height: 2.18;
+        font-weight: 700;
+        line-height: 1.5;
         letter-spacing: .075em;  
         color: $navy2;
         @include pc-s{
@@ -90,7 +92,7 @@ greeting
     &__sub-title{
         color: $navy2;
         font-size: 24px;
-        line-height: 2;
+        line-height: 1.75;
         letter-spacing: .075em;  
         margin-bottom: 40px;
         @include pc-s{
@@ -113,7 +115,7 @@ greeting
     &__title{
         color: $navy;
         font-size: 24px;
-        line-height: 2;
+        line-height: 1.75;
         letter-spacing: .075em;  
         margin-bottom: 40px;
         @include pc-s{
@@ -135,6 +137,9 @@ greeting
 
 .greeting-seq3{
     padding: 80px 0;
+    @include pc-s{
+        padding: 80px 0 160px;
+    }
 
     .greeting-seq2__text{
         margin-bottom: 80px;
@@ -235,7 +240,7 @@ access
     &__text{
         color: $navy2;
         font-size: 18px;
-        line-height: 2.22;
+        line-height: 2;
         letter-spacing: .075em;
         margin-bottom: 32px;
     }
@@ -244,7 +249,7 @@ access
         width: 84px;
         height: 24px;
         color: $navy2;
-        border-radius: 3px;
+        border-radius: 2px;
         border: 1px solid $navy2;
         transition: $transition01;
         font-size: 12px;

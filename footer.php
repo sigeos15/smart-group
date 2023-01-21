@@ -55,7 +55,7 @@
                 </li>
                 <li class="footer__top--li">
                     <a href="" class="footer__top__link d-block" target="_blank">
-                        <div class="footer__top__img flex-ce">
+                        <div class="footer__top__img footer__top__img--tra flex-ce">
                             <picture >
                                 <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img3-pc.svg') ?>" media="(min-width: 960px)">
                                 <img class="w-100 " src="<?php echo get_theme_file_uri('/build/images/footer-top-img3-sm.svg') ?>" alt="">
@@ -66,7 +66,7 @@
                 </li>
                 <li class="footer__top--li">
                     <a href="https://smart-farm.store/" class="footer__top__link d-block" target="_blank">
-                        <div class="footer__top__img flex-ce">
+                        <div class="footer__top__img footer__top__img--tra flex-ce">
                             <picture >
                                 <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img4-pc.svg') ?>" media="(min-width: 960px)">
                                 <img class="w-100 " src="<?php echo get_theme_file_uri('/build/images/footer-top-img4-sm.svg') ?>" alt="">
@@ -144,9 +144,9 @@
             </div>
         </section>
     </div>
+    <section class="to-top-section t-center flex-ce color-white font-multi-display font-medium text-uppercase js-top-button">page TOP</section>
 </footer>
 
-<section class="to-top-section t-center flex-ce color-white font-multi-display font-medium text-uppercase js-top-button">page TOP</section>
 
 <?php wp_footer(); ?>
 </body>

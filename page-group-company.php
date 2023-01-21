@@ -47,7 +47,7 @@ get_header();
                 </div>
             </div>
         </div>
-        <a class="gp-cp-about__btn flex-ce color-white font-bold margin-center" href="" target="_blank">ホームページへ</a>
+        <a class="gp-cp-about__btn flex-ce color-white font-bold margin-center" href="https://amour-amagasaki.com/" target="_blank">ホームページへ</a>
     </div>
 </section>
 

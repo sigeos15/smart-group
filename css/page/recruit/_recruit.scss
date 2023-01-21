@@ -14,14 +14,15 @@
         content: '';
         display: block;
         width: 100%;
-        aspect-ratio: 1400 / 630;
-        max-height: 630px;
+        aspect-ratio: 348 / 414;
+        max-height: 348px;
         background-color: $white;
-        opacity: 0;
         top: 0;
         left: 0;
         @include pc-s{
             opacity: 1;
+            aspect-ratio: 1400 / 630;
+            max-height: 630px;
         }
     }
 
@@ -103,7 +104,13 @@
     }
 
     &__title{
+        letter-spacing: 0.075em;
         margin: 0 auto 60px;
+        font-size: 22px;
+        line-height: 1.67;
+        @include pc-s{
+            font-size: 32px;
+        }
     }
 
     &--ul{
@@ -157,7 +164,8 @@
         letter-spacing: .075em;
         line-height: 1.67;
         @include pc-s{
-            font-size: 16px;
+            font-size: 24px;
+            line-height: 1.5;
             margin-bottom: 16px;
         }
     }
@@ -222,6 +230,7 @@
                 border: 3px solid #2B4285;
                 width: 12px;
                 height: 12px;
+                margin-top: 2px;
             }
             @include pc-s{
                 font-size: 24px;
@@ -258,6 +267,7 @@
 
     &__title{
         font-size: 22px;
+        line-height: 1.4643;
         margin-bottom: 4px;
         @include pc-s{
             font-size: 32px;
@@ -267,6 +277,8 @@
         font-size: 14px;
         letter-spacing: .2em;
         margin-bottom: 40px;
+        line-height: 1.5;
+        font-weight: 300;
         @include pc-s{
             font-size: 20px;
             margin-bottom: 60px;
@@ -350,22 +362,23 @@
         }
         &__name-top{
             color: #7A7A7A;
-            line-height: 1;
+            line-height: 1.5;
         }
         &__name{
             color: #404040;
             font-size: 28px;
-            line-height: 1.67;
+            line-height: 1.4643;
             margin-bottom: 6px;
             @include pc-s{
                 margin-bottom: 2px;
             }
         }
         &__name-bottom{
+            line-height: 1.4615;
+            font-weight: 500;
             color: $blue;
             font-size: 13px;
             letter-spacing: .135em;
-            line-height: 1;
             margin-bottom: 33px;
             position: relative;
             &::before{

@@ -350,12 +350,12 @@ animetion
 }
 
 .marquee-anim {
-    transition: all .3s;
+    transition: all .5s;
 }
 
 .marquee-anim{
     opacity: 1;
-    animation: marquee 30s linear infinite;
+    animation: marquee 80s linear infinite;
     position: absolute;
     top: 0;
     left: 0;
@@ -389,16 +389,16 @@ animetion
 //Pure CSS Text Reveal
 .anima-reveal-text,
 .anima-reveal-text::after {
-    animation-delay: var(--animation-delay, 2s);
+    animation-delay: var(--animation-delay, 3s);
     animation-iteration-count: var(--iterations, 1);
-    animation-duration: var(--duration, 800ms);
+    animation-duration: var(--duration, 1500ms);
     animation-fill-mode: both;
     animation-timing-function: cubic-bezier(0.0, 0.0, 0.2, 1);
 }
 
 .anima-reveal-text {
     --animation-delay: var(--delay, 0);
-    --animation-duration: var(--duration, 800ms);
+    --animation-duration: var(--duration, 1500ms);
     --animation-iterations: var(--iterations, 1);
     position: relative;
     font-size: 10vw;
@@ -446,5 +446,19 @@ animetion
     
     100% {
         transform: scaleX(0);
+    }
+}
+
+
+
+.anima-image-scale {
+    overflow: hidden;
+    & img {
+        transition: .8s;
+    }
+    &:hover{
+        & img {
+            transform: scale(1.2);
+        }
     }
 }

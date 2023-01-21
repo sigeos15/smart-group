@@ -5,11 +5,10 @@
 page TOP
 ----------------------------------- */
 .to-top-section{
-  position: fixed;
+  position: absolute;
   bottom:0;
   left: 50%;
   transform: translate(-50%,0);
-  z-index:900;
   width: 172px;
   height: 44px;
   background-color: #086E8A;
@@ -115,6 +114,7 @@ contact-us
     border-radius: 3px;
     border: 1px solid $white;
     height: 52px;
+    font-size: 14px;
     &--asset{
       top: 50%;
       right: 32.5px;
@@ -130,13 +130,14 @@ footer
 .footer {
   padding: 80px 0 120px;
   background-color: $navy2;
+  position: relative;
   @include tb-s{
     padding: 80px 0 100px;
   }
 
   &__top{
     padding-bottom: 60px;
-    border-bottom: 1px solid $white;
+    border-bottom: 1px solid #9DA3A7;
     @include tb-s{
       padding-bottom: 40px;
     }
@@ -148,13 +149,11 @@ footer
         gap: 0 24px;
       }
     }
-    &--li{
-
-    }
     &__link{
       font-size: 12px;
       letter-spacing: .04em;
       line-height: 1.67;
+      color: #9DA3A7; 
       &:hover{
         .footer__top__img{
           background-color: #EBF0FF;
@@ -229,7 +228,7 @@ footer
       }
       &__btn{
         border: 1px solid $white;
-        font-size: 12px;
+        font-size: 11px;
         line-height: 1.92;
         letter-spacing: .235em;
         height: 49px;
@@ -284,6 +283,9 @@ footer
           max-width: 306px;
           margin-bottom: 30px;
         }
+        & img {
+          max-width: 306px;
+        }
       }
       &__text{
         margin-bottom: 60px;
@@ -319,6 +321,8 @@ footer
 
         &--text1{
           margin-bottom: 16px;
+          letter-spacing: 0.095em;
+          line-height: 1.67;
         }
         &--text2{
           & a{
@@ -335,8 +339,13 @@ footer
           letter-spacing: .235em;
           line-height: 1.43;
           margin-bottom: 15px;
+          display: block;
+          align-items: center;
           & span{
             margin-left: 30px;
+          }
+          & svg {
+            transform: translateY(-2px);
           }
           &:hover{
             & path{

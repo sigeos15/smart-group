@@ -108,19 +108,21 @@ header
         left:0;
         right: 0;
         height: 100vh;
-        background-color: $hum-bg-color;
+        background-color: rgba($hum-bg-color, .79);
+        backdrop-filter: brightness(-30%) blur(26px);
         overflow-y: scroll;
         visibility: hidden;
         opacity: 0;
         transition: $transition01;
-        padding-top: 97px;
+        padding-top: 79px;
         padding-bottom: 216px;
 
         &::before{
             content:'';
             width: 100%;
             height: 56px;
-            background-color: $hum-bg-color;
+            background-color: rgba($hum-bg-color, .79);
+            backdrop-filter: brightness(-30%) blur(26px);
             position: fixed;
             top: 0;
             left:0;
@@ -149,6 +151,7 @@ header
             transition: $transition01;
             &--span{
                 margin-left: 12px;
+                font-weight: 300;
             }
             &--child{
                 padding-left: 20px;
@@ -221,6 +224,7 @@ header
                 background-color: $navy2;
                 height: 2px;
                 width: 100%;
+                opacity: 0;
             }
             &:hover{
                 &::before{

@@ -3,7 +3,7 @@
         <table class="table">
             <tr>
                 <th>会社名</th>
-                <td>テーブル株式会社</td>
+                <td>株式会社スマートグループ</td>
             </tr>
             <tr>
                 <th>代表者</th>

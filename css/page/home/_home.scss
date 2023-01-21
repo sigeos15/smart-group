@@ -66,7 +66,7 @@
     &__btn{
         width: 190px;
         height: 44px;
-        background-color: $navy;
+        background-color: #086E8A;
         box-shadow: 3px 5px 10px rgba($black, .18);
         border-radius: 3px;
         transition: $transition01;
@@ -76,9 +76,9 @@
         & path{ transition: $transition01; }
         &:hover{
             background-color: $white;
-            color: $navy;
+            color: #086E8A;
             & path{
-                fill: $navy;
+                fill: #086E8A;
             }
         }
         @include pc-s{
@@ -91,7 +91,7 @@
 
 
 .home-hero-slider{
-    padding: 80px 0  160px;
+    padding: 0 0  160px;
     @include pc-s{
         padding: 110px 0  240px;
     }
@@ -116,7 +116,22 @@
     }
 }
 
+.front-hero-slider__slide{
+    .front-hero-slider__interior{
+        overflow: hidden;
+        border-radius: 10px;
+    }
 
+    & img {
+        transition: .8s;
+    }
+    &:hover{
+        & img {
+            transform: scale(1.3);
+
+        }
+    }
+}
 
 .our-business{
     padding-bottom: 120px;
@@ -125,7 +140,7 @@
         padding-bottom: 80px;
     }
     .home-section-title{
-        margin-bottom: 20px;
+        margin-bottom: 14px;
         position: relative;
         z-index: 5;
         @include tb-m{
@@ -176,23 +191,33 @@
     }
     &__img{
         margin-bottom: 20px;
+        overflow: hidden;
         @include tb-m{
             margin-bottom: 16px;
+        }
+        & img {
+            transition: .8s;
+        }
+        &:hover{
+            & img {
+                transform: scale(1.3);
+            }
         }
     }
     &__title{
         color: $navy;
         font-size: 24px;
         letter-spacing: .075em;
-        line-height: 2;
+        line-height: 1.5;
         margin-bottom: 10px;
         @include tb-m{
             font-size: 28px;
+            line-height: 1.464;
         }
     }
     &__text{
         color: $navy;
-        font-size: 14px;
+        font-size: 15px;
         letter-spacing: .075em;
         line-height: 1.67;
         @include tb-m{
@@ -202,11 +227,13 @@
 
     &__btn{
         border-radius: 3px;
-        border: 1px solid $navy;
+        border: 1px solid #002D44;
         width: 100%;
         height: 52px;
         letter-spacing: .08em;
         position: relative;
+        font-size: 14px;
+        color: #002D44;
         @include pc-s{
             width: 220px;
             height: 64px;
@@ -222,7 +249,7 @@
                 width: 24px;
                 height: 1px;
                 display: block;
-                background-color: $navy;
+                background-color: #002D44;
             }
         }
         
@@ -272,7 +299,7 @@
 
     &__body{
         background-color: #001522;
-        box-shadow: 2px 4px 30px rgba(#001522, .96);
+        box-shadow: 2px 4px 20px rgb(0 0 0 / 30%);
         padding: 80px 0;
         position: relative;
         z-index: 5;
@@ -280,7 +307,7 @@
             width: vw(374, 414);
             max-width: 788px;
             @include pc-s{
-                width: calc(788 / 1250 * 100%);
+                width: 85%;
                 margin: 0;
             }
         }
@@ -311,7 +338,7 @@
         }
         @include pc-s{
             font-size: 36px;
-            margin-bottom: 50px;
+            margin-bottom: 66px;
         }
     }
 
@@ -321,7 +348,7 @@
         margin-bottom: 80px;
         @include pc-s{
             font-size: 16px;
-            margin-bottom: 52px;
+            margin-bottom: 56px;
         }
     }
 
@@ -386,6 +413,10 @@
         }
     }
 
+    &--li{
+        border-radius: 10px;
+    }
+
     &--ul{
         margin-bottom: 80px;
         @include pc-s{
@@ -415,7 +446,11 @@
     }
 
     .home-section-title{
-        margin-bottom: 20px;
+        margin-bottom: 30px;
+        &__h2{
+            line-height: 1;
+            margin-top: 10px;
+        }
         @include pc-s{
             margin-bottom: 64px;
         }
@@ -460,7 +495,7 @@
         &__title{
             font-size: 26px;
             letter-spacing: .075em;
-            line-height: 1.67;
+            line-height: 1.462;
             margin-bottom: 62px;
             color: $white;
             position: relative;

@@ -212,7 +212,7 @@
             color: #555555;
             transition: $transition01;
             &::placeholder{
-                color: #CCCCCC;
+                color: #444444;
             }
             &:focus{
                 border: 1px solid #C5C5C5;
@@ -299,7 +299,7 @@
     &__link{
         text-decoration: underline;
         font-size: 14px;
-        margin-bottom: 40px;
+        margin-bottom: 60px;
         letter-spacing: .04em;
         color: $navy2;
         @include pc-s{
@@ -335,14 +335,19 @@
         width: 100%;
         height: 80px;
         background-color: #086E8A !important;
-        border: none;
+        border: none !important;
         border-radius: 3px;
         color: $white !important;
         position: relative;
         font-size: 16px;
+        font-weight: 700;
+        line-height: 1.67;
+        padding: 10px 50px;
+
         cursor: pointer;
         @include pc-s{
-            height: 64px;
+            height: auto;
+            padding: 21px 10px 19px !important;
         }
     }
 }

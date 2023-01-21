@@ -29,7 +29,7 @@
   <div class="home-fv__inner margin-center">
     <div class="home-fv__pc-inner">
       <h2 class="home-fv__title font-bold anima-reveal-text">全ての<br>仕事と生活に<sapn class="home-fv__title--span">スマート</sapn>を。</h2>
-      <p class="home-fv__sub-title font-bold anima-reveal-text">現代の複雑な社会に。<br>あなたに合ったあなただけの「スマート」を。</p>
+      <p class="home-fv__sub-title font-bold anima-reveal-text">現代の複雑な社会に。<br>あなたに合った、あなただけの「スマート」を。</p>
       <a href="<?php echo site_url('/contact'); ?>" class="home-fv__btn flex-ce color-white font-bold ">
           <svg id="email_2_" data-name="email (2)" xmlns="http://www.w3.org/2000/svg" width="20" height="14" viewBox="0 0 20 14">
           <g id="グループ_43389" data-name="グループ 43389" transform="translate(0 0)">
@@ -196,7 +196,7 @@
     <div class="home-recruit__warpper scroll-up">
       <p class="home-recruit__title font-bold">ともに成長を<br>目指す皆さまへ。</p>
       <ul class="home-recruit--ul">
-        <li class="home-recruit--li">
+        <li class="home-recruit--li anima-image-scale">
           <a href="<?php echo site_url('/recruit/?flag=telephone'); ?>" >
             <picture>
                 <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img1-pc.png') ?>" media="(min-width: 960px)">
@@ -204,7 +204,7 @@
             </picture> 
           </a>
         </li>
-        <li class="home-recruit--li">
+        <li class="home-recruit--li anima-image-scale">
           <a href="<?php echo site_url('/recruit/?flag=employee'); ?>" >
             <picture>
                 <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img2-pc.png') ?>" media="(min-width: 960px)">
@@ -245,7 +245,7 @@
       <div class="gr-com__content gr-com__content--right">
         <div class="gr-com__content--right--inner margin-center">
           <p class="gr-com__content__title font-bold">一般社団法人 Amour</p>
-          <p class="gr-com__content__text color-white">障がい福祉事業【就労継続支援A型】Amour(アムール)は“愛 が溢れる職場 ”「働くって楽しい!」をみんなで実感したい!「誰もが輝ける場所」 にしたい!<br>そんな想いからアムールは始まりました。</p>
+          <p class="gr-com__content__text color-white">障がい福祉事業【就労継続支援A型】<br>Amour(アムール)は“愛 が溢れる職場 ”「働くって楽しい!」をみんなで実感したい!「誰もが輝ける場所」 にしたい!<br>そんな想いからアムールは始まりました。</p>
           <a href="<?php echo site_url('/group-company'); ?>" class="our-business__btn flex-ce font-bold font-multi-display">
           MORE
             <span class="our-business__btn--asset pc-none-s"><svg xmlns="http://www.w3.org/2000/svg" width="8.535" height="13" viewBox="0 0 8.535 13">
