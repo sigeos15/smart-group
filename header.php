@@ -30,16 +30,16 @@
 
 <body <?php body_class(); ?> id="body">
 
-    <header class="header" id="header">
+    <header class="header <?php if ( !is_home() && !is_front_page() ){ echo 'header-2'; } ?>" id="header">
         <div class="header__wrapper position-r">
             <div class="header__inner margin-center d-flex align-items-center justify-content-between">
                 <div class="header__img js-hum-img">
                     <a href="<?php echo site_url('/'); ?>">
                         <picture >
-                            <source srcset="<?php echo get_theme_file_uri('/build/images/header-pc-logo.svg') ?>" media="(min-width: 780px)">
-                            <img class="w-100 header__img--hum-off" src="<?php echo get_theme_file_uri('/build/images/header-sm-logo-off.svg') ?>" alt="">
+                            <source srcset="<?php echo get_theme_file_uri('/build/images/header-pc-logo.png') ?>" media="(min-width: 780px)">
+                            <img class="w-100 header__img--hum-off" src="<?php echo get_theme_file_uri('/build/images/header-sm-logo-off.png') ?>" alt="">
                         </picture> 
-                        <img class="w-100 header__img--hum-on" src="<?php echo get_theme_file_uri('/build/images/header-sm-logo-on.svg') ?>" alt="">
+                        <img class="w-100 header__img--hum-on" src="<?php echo get_theme_file_uri('/build/images/header-sm-logo-on.png') ?>" alt="">
                     </a>
                 </div>
                 
@@ -97,7 +97,7 @@
                                 <li><a href="<?php echo site_url('/sdgs'); ?>">SDGsの取り組み</a></li>
                                 <li style="opacity: 0; pointer-events: none;">採用情報</li>
                             </ul>
-                            <div class="header__pc-nav__cta" style="opacity: 0; pointer-events: none;"></div>
+                            <div class="header__pc-nav__cta" style="opacity: 0; pointer-events: none;">お問い合わせ</div>
                         </nav>
                     </div>
                 </div>
@@ -167,6 +167,6 @@
                 </div>
             </div>
         </div>
-
-        <?php echo get_template_part('/inc/breadcrumb', null, 'pc-none-s'); ?>
     </header>
+    
+    <?php echo get_template_part('/inc/breadcrumb', null, 'pc-none-s'); ?>

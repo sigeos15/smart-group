@@ -12,7 +12,7 @@ get_header();
 <section class="business-show-switch">
     <div class="business-show-switch__inner margin-center">
         <div class="business-show-switch__logo flex-ce">
-            <img src="<?php echo get_theme_file_uri('/build/images/business-show-logo.svg') ?>" alt="">
+            <img src="<?php echo get_theme_file_uri('/build/images/business-show-logo.png') ?>" alt="">
         </div>
         <ul class="business-show-switch--ul d-grid">
             <li class="business-show-switch--li font-bold "><a class="flex-ce is-active" href="<?php echo site_url('/telecom'); ?>">通信事業</a></li>

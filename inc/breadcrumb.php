@@ -2,7 +2,7 @@
 <!-- breadcrumb -->
 <section class="breadcrumb <?php echo $args; ?>">
     <div class="breadcrumb__inner margin-center">
-        <ul class="breadcrumb--ul d-flex align-items-center">
+        <ul class="breadcrumb--ul">
             <li class="breadcrumb--li">
                 <a href="/">TOP</a>
             </li>

@@ -3,9 +3,12 @@
 
 
 .business-show-switch{
-    margin-top: 60px;
+    margin-top: 120px;
     padding: 40px 0;
     background-color: $white;
+    @include pc-s{
+        padding: 60px 0;
+    }
 
     &__inner{
         width: vw(352, 414);
@@ -18,7 +21,8 @@
     }
 
     &__logo{
-        margin-bottom: 32px;
+        width: 164px;
+        margin: 0 auto 32px;
         @include pc-s{
             margin-bottom: 0;
         }
@@ -199,10 +203,11 @@
     &__title{
         font-size: 32px;
         letter-spacing: .075em;
-        line-height: 2;
+        line-height: 1.5;
         margin-bottom: 40px;
         color: $blue;
         @include pc-s{
+            line-height: 1.75;
             margin-bottom: 56px;
         }
     }
@@ -232,7 +237,7 @@
         }
     }
     &__link{
-        margin-top: 40px;
+        margin: 40px 0;
         & a{
             font-size: 14px;
             letter-spacing: .075em;

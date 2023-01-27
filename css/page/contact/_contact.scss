@@ -49,9 +49,6 @@
         &:not(&:last-of-type){
             margin-bottom: 40px;
         }
-        .contact-title{
-
-        }
     }
 }
 
@@ -108,6 +105,9 @@
         }
         @include pc-s{
             padding: 10px 0;
+            &.p2{
+                padding: 17px 0;
+            }
             .contact-panel__inner{
                 display: flex;
                 align-items: center;
@@ -155,8 +155,8 @@
                 background-color: $navy2;
             }
             &.off{
-                color: #404040;
-                border: 1px solid #404040;
+                color: #C5C5C5;
+                border: #C5C5C5 1px solid;
             }
         }
     }
@@ -342,7 +342,7 @@
         font-size: 16px;
         font-weight: 700;
         line-height: 1.67;
-        padding: 10px 50px;
+        padding: 10px 36px;
 
         cursor: pointer;
         @include pc-s{

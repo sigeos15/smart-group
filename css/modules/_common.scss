@@ -110,6 +110,12 @@
     }
     &.group-companies{
         background-image: url(./../images/group-companies-header-bg-sm.png);
+        @media screen and (max-width: 780px) {
+            .page-header__title {
+                line-height: 1;
+                margin-bottom: 8px;
+            }
+        }
         @include tb-s{
             background-image: url(./../images/group-companies-header-bg-pc.png);
         }
@@ -171,7 +177,7 @@ table
         justify-content: center;
         text-align: center;
         padding: 24px 16px 22px;
-        font-size: 14px;
+        font-size: 15px;
         font-weight: 400;
         background-color: #EDEFF1;
         @include pc-s{
@@ -305,7 +311,7 @@ contact-header
     font-weight: bold;
     color: #001522;
     line-height: 1.5;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     font-size: 16px;
     border-left: 4px solid $navy;
     transform: translateY(2px);

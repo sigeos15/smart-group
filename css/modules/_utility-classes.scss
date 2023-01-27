@@ -136,10 +136,10 @@
 }
 
 .color-black{
-    color: s.$black;
+    color: s.$black !important;
 }
 .color-white{
-    color: s.$white;
+    color: s.$white !important;
 }
 
 /*
@@ -344,9 +344,9 @@ animetion
 .roop-wrapper{
     position: relative;
     // max-width: 1000px;
-    height: 70px;
+    // height: 70px;
     margin: 0 auto;
-    overflow: hidden;
+    // overflow: hidden;
 }
 
 .marquee-anim {

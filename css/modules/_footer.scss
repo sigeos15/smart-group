@@ -60,7 +60,7 @@ contact-us
     &__h2{
       font-size: 40px;
       letter-spacing: .06em;
-      line-height: 1;
+      line-height: 1.4;
       margin-right: 24px;
       @include pc-s{
         font-size: 80px;
@@ -70,9 +70,10 @@ contact-us
       &--span{
         font-size: 14px;
         letter-spacing: .075em;
-        line-height: 2.57;
+        line-height: 1.4285;
         @include pc-s{
           font-size: 20px;
+          line-height: 1.45;
         }
       }
     }

@@ -7,7 +7,7 @@
     </li>
     <li class="recruit-panel__contents--li">
         <h3 class="recruit-panel__contents__title">業務内容</h3>
-        <p class="recruit-panel__contents__text">自社のコールシステムから色々な店舗様や企業様へ電話していただきます。</p>
+        <p class="recruit-panel__contents__text">各商材ごとにトークスクリプトを用意しています。<br>自社のコールシステムから色々な店舗様や企業様へ電話していただきます。</p>
     </li>
     <li class="recruit-panel__contents--li">
         <h3 class="recruit-panel__contents__title">応募資格</h3>
@@ -27,7 +27,7 @@
         </tr>
         <tr>
             <th>業務内容</th>
-            <td>各商材ごとにトークスクリプトを用意しています。<br>自社のコールシステムから色々な店舗様や企業様へ電話していただきます。</td>
+            <td>電話にてお客様に商材のご説明やご提案</td>
         </tr>
         <tr>
             <th>給与</th>

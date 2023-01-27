@@ -136,7 +136,7 @@ greeting
 }
 
 .greeting-seq3{
-    padding: 80px 0;
+    padding: 80px 0 160px;
     @include pc-s{
         padding: 80px 0 160px;
     }
@@ -163,6 +163,13 @@ overflow
 
 .overflow{
     padding-bottom: 160px;
+
+    & th{
+        font-weight: bold;
+    }
+    & td{
+        font-size: 15px;
+    }
 }
 
 
@@ -269,3 +276,4 @@ access
         }
     }
 }
+

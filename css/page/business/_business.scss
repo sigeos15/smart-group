@@ -2,6 +2,7 @@
 @use '../../setting/setting' as *;
 
 .business-group{
+    margin-top: 40px;
     padding: 80px 0;
     background-color: #EFF3F6;
 
@@ -30,6 +31,7 @@
         font-size: 24px;
         color: $navy;
         margin-bottom: 22px;
+        font-weight: 700;
         @include tb-m{
             font-size: 29px;
             text-align: left;
