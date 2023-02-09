@@ -22,7 +22,7 @@ new HeroSlider('front-hero-slider',{
     type: "carousel",
     autoplay: 3000,
     focusAt: 'center',
-    perView: 1.8,
+    perView: 3,
     gap: 0,
     breakpoints: {
         1400: {

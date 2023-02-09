@@ -15,7 +15,7 @@
             </div>
         </div>
         <p class="contact-us__text t-center color-white line-height-l">集客対策・コスト削減などに関するお問い合わせ・弊社サービス内容について<br>また、採用についてはこちらからお気軽にお問い合わせください。</p>
-        <a class="contact-us__btn flex-ce margin-center  position-r color-white font-bold pc-none-s">CONTACT
+        <a href="<?php echo site_url('/contact'); ?>" class="contact-us__btn flex-ce margin-center  position-r color-white font-bold pc-none-s">CONTACT
             <span class="contact-us__btn--asset position-a">
                 <svg xmlns="http://www.w3.org/2000/svg" width="8.535" height="13" viewBox="0 0 8.535 13">
                 <path id="パス_156553" data-name="パス 156553" d="M1.517,58.65,6.5,63.955l4.983-5.305L13,60.265l-6.5,6.92L0,60.265Z" transform="translate(-58.65 13) rotate(-90)" fill="#fff"/>
@@ -54,7 +54,7 @@
                     </a>
                 </li>
                 <li class="footer__top--li">
-                    <a href="" class="footer__top__link d-block" target="_blank">
+                    <a href="https://amour-amagasaki.com/" class="footer__top__link d-block" target="_blank">
                         <div class="footer__top__img footer__top__img--tra flex-ce">
                             <picture >
                                 <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img3-pc.svg') ?>" media="(min-width: 960px)">

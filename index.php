@@ -118,22 +118,28 @@
     <div class="container-m">
       <ul class="our-business--ul d-grid position-r scroll-up">
         <li class="our-business--li">
-          <div class="our-business__img"> 
-            <img src="<?php echo get_theme_file_uri('/build/images/our-business-img1-sm.png') ?>" alt="">
+          <div class="our-business__img">
+            <a href="<?php echo site_url('/telecom'); ?>">
+              <img src="<?php echo get_theme_file_uri('/build/images/our-business-img1-sm.png') ?>" alt="">
+            </a>
           </div>
           <h3 class="our-business__title font-heavy">通信事業</h3>
           <p class="our-business__text">コスト削減にとことん拘り、省エネ商品の販売や地球環境を考えたインフラ提案など、様々なシーンに合わせてお客様にベストなご提案をしています。</p>
         </li>
         <li class="our-business--li">
           <div class="our-business__img"> 
-            <img src="<?php echo get_theme_file_uri('/build/images/our-business-img2-sm.png') ?>" alt="">
+            <a href="<?php echo site_url('/wholesale'); ?>">
+              <img src="<?php echo get_theme_file_uri('/build/images/our-business-img2-sm.png') ?>" alt="">
+            </a>
           </div>
           <h3 class="our-business__title font-heavy">販売・卸し事業</h3>
           <p class="our-business__text">コロナ対策衛生用品のPCR検査キットや非接触型体温計など数々の衛生用品や、美容機器などを取り扱っております。</p>
         </li>
         <li class="our-business--li">
-          <div class="our-business__img"> 
-            <img src="<?php echo get_theme_file_uri('/build/images/our-business-img3-sm.png') ?>" alt="">
+          <div class="our-business__img">
+            <a href="<?php echo site_url('/sdgs'); ?>">
+              <img src="<?php echo get_theme_file_uri('/build/images/our-business-img3-sm.png') ?>" alt="">
+            </a>
           </div>
           <h3 class="our-business__title font-heavy">SDGsの取り組み</h3>
           <p class="our-business__text">社員一人ひとりが常に環境問題と向き合い、自然や緑を大切にしています。皆が気持ちの良い住まいづくりをまずは自分達が拠点とする尼崎からと日々色々なことに取り組んでいます。</p>
@@ -188,40 +194,42 @@
 
 <section class="home-recruit">
   <div class="container-m">
-    <div class="home-section-title scroll-up">
-      <p class="home-section-title__sub-title">採用情報</p>
-      <h2 class="home-section-title__h2">RECRUIT</h2>
+    <div class="home-recruit__inner">
+      <div class="home-section-title scroll-up">
+        <p class="home-section-title__sub-title">採用情報</p>
+        <h2 class="home-section-title__h2">RECRUIT</h2>
+      </div>
+  
+      <div class="home-recruit__warpper scroll-up">
+        <p class="home-recruit__title font-bold">ともに成長を<br>目指す皆さまへ。</p>
+        <ul class="home-recruit--ul">
+          <li class="home-recruit--li anima-image-scale">
+            <a href="<?php echo site_url('/recruit/?flag=telephone'); ?>" >
+              <picture>
+                  <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img1-pc.png') ?>" media="(min-width: 960px)">
+                  <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/recruit-img1-sm.png') ?>" alt="">
+              </picture> 
+            </a>
+          </li>
+          <li class="home-recruit--li anima-image-scale">
+            <a href="<?php echo site_url('/recruit/?flag=employee'); ?>" >
+              <picture>
+                  <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img2-pc.png') ?>" media="(min-width: 960px)">
+                  <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/recruit-img2-sm.png') ?>" alt="">
+              </picture> 
+            </a>
+          </li>
+        </ul>
+      </div>
+  
+      <a href="<?php echo site_url('/recruit'); ?>" class="our-business__btn flex-ce font-bold font-multi-display scroll-up">
+      MORE
+        <span class="our-business__btn--asset pc-none-s"><svg xmlns="http://www.w3.org/2000/svg" width="8.535" height="13" viewBox="0 0 8.535 13">
+          <path id="パス_156553" data-name="パス 156553" d="M1.517,58.65,6.5,63.955l4.983-5.305L13,60.265l-6.5,6.92L0,60.265Z" transform="translate(-58.65 13) rotate(-90)" fill="#002d44"/>
+        </svg>
+        </span>
+      </a>
     </div>
-
-    <div class="home-recruit__warpper scroll-up">
-      <p class="home-recruit__title font-bold">ともに成長を<br>目指す皆さまへ。</p>
-      <ul class="home-recruit--ul">
-        <li class="home-recruit--li anima-image-scale">
-          <a href="<?php echo site_url('/recruit/?flag=telephone'); ?>" >
-            <picture>
-                <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img1-pc.png') ?>" media="(min-width: 960px)">
-                <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/recruit-img1-sm.png') ?>" alt="">
-            </picture> 
-          </a>
-        </li>
-        <li class="home-recruit--li anima-image-scale">
-          <a href="<?php echo site_url('/recruit/?flag=employee'); ?>" >
-            <picture>
-                <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img2-pc.png') ?>" media="(min-width: 960px)">
-                <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/recruit-img2-sm.png') ?>" alt="">
-            </picture> 
-          </a>
-        </li>
-      </ul>
-    </div>
-
-    <a href="<?php echo site_url('/recruit'); ?>" class="our-business__btn flex-ce font-bold font-multi-display scroll-up">
-    MORE
-      <span class="our-business__btn--asset pc-none-s"><svg xmlns="http://www.w3.org/2000/svg" width="8.535" height="13" viewBox="0 0 8.535 13">
-        <path id="パス_156553" data-name="パス 156553" d="M1.517,58.65,6.5,63.955l4.983-5.305L13,60.265l-6.5,6.92L0,60.265Z" transform="translate(-58.65 13) rotate(-90)" fill="#002d44"/>
-      </svg>
-      </span>
-    </a>
   </div>
 </section>
 
