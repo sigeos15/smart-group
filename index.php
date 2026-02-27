@@ -69,10 +69,10 @@
           </li>
           <li class="front-hero-slider__slide">
             <div class="front-hero-slider__interior">
-              <a href="<?php echo site_url('/recruit-contact'); ?>" >
+              <a href="https://residentialcaredevelopment.jp/" >
                 <picture >
-                    <source srcset="<?php echo get_theme_file_uri('/build/images/slide3-pc.png') ?>" media="(min-width: 960px)">
-                    <img class="" src="<?php echo get_theme_file_uri('/build/images/slide3-pc.png') ?>" alt="smart group">
+                    <source srcset="<?php echo get_theme_file_uri('/build/images/slide3-pc.jpg') ?>" media="(min-width: 960px)">
+                    <img class="" src="<?php echo get_theme_file_uri('/build/images/slide3-pc.jpg') ?>" alt="smart group">
                 </picture> 
               </a>
             </div>

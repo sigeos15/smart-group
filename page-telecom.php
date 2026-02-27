@@ -15,7 +15,7 @@ get_header();
             <img src="<?php echo get_theme_file_uri('/build/images/business-show-logo.png') ?>" alt="">
         </div>
         <ul class="business-show-switch--ul d-grid">
-            <li class="business-show-switch--li font-bold "><a class="flex-ce" href="https://residentialcaredevelopment.jp/">不動産事業</a></li>
+            <li class="business-show-switch--li font-bold "><a class="flex-ce" href="https://www.smart-group.jp/realestate/">不動産事業</a></li>
             <li class="business-show-switch--li font-bold "><a class="flex-ce is-active" href="<?php echo site_url('/telecom'); ?>">通信事業</a></li>
             <li class="business-show-switch--li font-bold "><a class="flex-ce" href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業</a></li>
             <li class="business-show-switch--li font-bold "><a class="flex-ce" href="<?php echo site_url('/sdgs'); ?>">SDGsの取り組み</a></li>
