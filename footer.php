@@ -1,4 +1,3 @@
-
 <section class="contact-us">
     <div class="container-m">
         <div class="contact-us__title">
@@ -125,10 +124,12 @@
                 <div class="footer__bottom__left__text">
                     <div class="footer__bottom__left__text__header d-flex align-items-start justify-content-between">
                         <p class="footer__bottom__left__text--text font-bold">株式会社スマートグループ</p>
-                        <a href="https://goo.gl/maps/irfS5rHmVBMm4KBf8" class="footer__bottom__left__text__header--btn flex-ce font-heavy color-white" target="_blank">MAP</a>
+                        <a href="https://goo.gl/maps/RYeEoiiwf19gzyNb9" class="footer__bottom__left__text__header--btn flex-ce font-heavy color-white" target="_blank">MAP</a>
                     </div>
-                    <p class="footer__bottom__left__text--text footer__bottom__left__text--text1">〒660-0892<br>兵庫県尼崎市東難波町5丁目8番26号<br>リアライズ尼崎8B</p>
-                    <p class="footer__bottom__left__text--text footer__bottom__left__text--text2"><a href="tel:+06-4950-4776" class="footer__bottom__left__text--text font-bold">TEL. 06-4950-4776</a><a href="tel:06-4950-9398" class="footer__bottom__left__text--text font-bold">FAX. 06-4950-9398</a></p>
+                    <p class="footer__bottom__left__text--text footer__bottom__left__text--text1">〒660-0868 兵庫県尼崎市西御園町119番地3 <br>第一寺町ビル7F</p>
+                    
+                    <p class="footer__bottom__left__text--text footer__bottom__left__text--text1"><a href="tel:+06-4950-4776" class="footer__bottom__left__text--text font-bold">TEL. 06-4950-4776</a><a href="tel:06-4950-9398" class="footer__bottom__left__text--text font-bold">FAX. 06-4950-9398</a></p>
+                    <p class="footer__bottom__left__text--text footer__bottom__left__text--text1">横浜支店:〒230-0071 横浜市鶴見区駒岡4-23-72<br>パティオ駒岡15号館204</p>
                 </div>
                 <div class="footer__bottom__left__insta">
                     <a href="https://www.instagram.com/smartgroup.co.ltd.all/" target="_blank" class="footer__bottom__left__insta__header d-block font-medium font-multi-display color-white">

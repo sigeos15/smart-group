@@ -1,6 +1,20 @@
 <div class="welfare__seq1">
     <section class="text-contents">
         <div class="container-960">
+            <h2 class="text-contents__title font-heavy">リフレッシュルーム</h2>
+            <p class="text-contents__text font-medium">仮眠やストレッチ、軽い運動ができるルームを設けております。<br>だれでも自由に利用できるので気分転換やコミュニケーションの場として人気スペースです。これからもスタッフの声を聞きながら、「もっとこんなのがあれば嬉しいな」をどんどん取り揃えていきます。</p>
+            <div class="text-contents__img">
+                <picture >
+                    <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img8-pc.png') ?>" media="(min-width: 960px)">
+                    <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img8-sm.png') ?>" alt="">
+                </picture> 
+            </div>
+        </div>
+    </section>
+</div>
+<div class="welfare__seq1">
+    <section class="text-contents">
+        <div class="container-960">
             <h2 class="text-contents__title font-heavy">社員旅行</h2>
             <p class="text-contents__text font-medium">年に一回は全員で社員旅行にいきます。<br>
 毎年行き先はみんなで食事しながら決めてます！<br>

@@ -25,6 +25,26 @@
         })(document);
     </script>
 
+    <style type="text/css">
+        .header__pc-nav-hover .header__pc-nav {
+            max-width: 800px;
+        }
+        @media screen and (min-width: 767px){
+            .container-m .our-business--ul{
+                grid-template-columns:repeat(auto-fit, calc((100% - 80px) / 4));
+                gap: 0 25px;
+            }
+            .container-m .business-group--ul{
+                grid-template-columns: repeat(auto-fit, calc((100% - 80px) / 4));
+                gap: 0 25px;
+            }
+            .rinenimg{
+                width:50%;
+                margin: auto;
+            }
+        }
+    </style>
+
     <?php wp_head(); ?>
 </head>
 
@@ -94,6 +114,7 @@
                                 <li style="opacity: 0; pointer-events: none;">TOP</li>
                                 <li><a href="<?php echo site_url('/telecom'); ?>">通信事業</a></li>
                                 <li><a href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業</a></li>
+                                <li><a href="https://residentialcaredevelopment.jp/">不動産事業</a></li>
                                 <li><a href="<?php echo site_url('/sdgs'); ?>">SDGsの取り組み</a></li>
                                 <li style="opacity: 0; pointer-events: none;">採用情報</li>
                             </ul>
@@ -119,6 +140,9 @@
                             </li>
                             <li class="header__hum--li">
                                 <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">Sales Wholesale</span></a>
+                            </li>
+                            <li class="header__hum--li">
+                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="https://residentialcaredevelopment.jp/">不動産事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">LEAL ESTATE</span></a>
                             </li>
                             <li class="header__hum--li">
                                 <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/sdgs'); ?>">SDGsの取り組み<span class="header__hum__link--span font-multi-display text-uppercase font-normal">SDGs Initiatives</span></a>

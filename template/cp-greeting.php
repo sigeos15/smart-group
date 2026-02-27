@@ -12,7 +12,15 @@
             <p class="greeting__text font-heavy">その一心でスマートグループは2016年に設立しました。<br>
 しかし、新型コロナウイルス感染拡大や原材料高騰、そして円安問題。日本を揺るがすニュースが相次いで出てくる中、一般家庭はもちろん、至る所で生計や経営の圧迫を受けている状況となっております。<br>
 そんな中で私たちは少しでも地域に貢献できるよう、コスト削減をテーマに日々走り続けています。</p>
+            
         </div>
+        
+    </div>
+</section>
+
+<section class="greeting-seq1">
+    <div class="container-960">
+        <p class="greeting__sub-title"><img class="rinenimg" src="<?php echo get_theme_file_uri('/build/images/messageImage.jpg') ?>" alt="理念"></p>
     </div>
 </section>
 
@@ -20,7 +28,7 @@
 <section class="greeting-seq2">
     <div class="container-960">
         <h2 class="greeting-seq2__title font-heavy">「あらゆるコストをスマートにさせる」</h2>
-        <p class="greeting-seq2__text font-heavy">そして「お客様に最高の満足度を提供する」という経営理念の下、私たちが紹介させていただいているコスト削減商品・サービスが全国の皆様に届き、少しでも喜んでいただけるよう全社員の総力でもって取り組んでおります。</p>
+        <p class="greeting-seq2__text font-heavy">「個人の可能性を最大化し、そして社会に貢献する」と経営理念で掲げている通り、私たちが紹介させていただいているコスト削減商品や収益化サービスが全国の皆様に届き、少しでも喜んでいただけるよう全社員の総力でもって取り組んでおります。</p>
     </div>
 </section>
 

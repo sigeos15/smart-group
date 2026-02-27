@@ -29,6 +29,21 @@
                 </div>
                 <p class="business-show-panel-icons__text font-bold t-center">胡蝶蘭 販売事業（EC）</p>
             </li>
+			<li class="business-show-panel-icons--li">
+				<div class="business-show-panel-icons__img flex-ce"><a href="https://www.smart-group.jp/realestate/" class="realestate-link">
+					<picture>
+						<source srcset="<?php echo get_theme_file_uri('/build/images/business-shoe-panel2-img3-pc.png') ?>" media="(min-width: 780px)">
+						<img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-shoe-panel2-img3-sm.png') ?>" alt="">
+					</picture></a>
+                </div><p class="business-show-panel-icons__text font-bold t-center">不動産事業</p>
+            </li>
+			<li class="business-show-panel-icons--li">
+                <div class="business-show-panel-icons__img flex-ce">
+                    <picture>
+						<source srcset="<?php echo get_theme_file_uri('/build/images/business-shoe-panel2-img4-pc.png') ?>" media="(min-width: 780px)">
+						<img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-shoe-panel2-img4-sm.png') ?>" alt="">
+					</picture></div><p class="business-show-panel-icons__text font-bold t-center">物流・倉庫事業</p>
+            </li>
         </ul>
 
     </div>

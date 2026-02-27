@@ -57,16 +57,19 @@
         <ul class="business-show-cards--ul  d-grid">
             <li class="business-show-cards--li scroll-up">
                 <div class="business-show-cards__contents">
-                    <p class="business-show-cards__sub-title font-bold flex-ce">ITコンサルティング事業</p>
-                    <h2 class="business-show-cards__title font-heavy">アルコールチェックや点呼データも全てクラウドで一括管理。「新時代」のリスクマネジメント！</h2>
-                    <p class="business-show-cards__text">2022年4月から道路交通法改正に伴い、安全運転管理者の業務に白ナンバー車両でもアルコールチェックが義務化されました。管理業務がより厳しく求められる現代では業務負担や点呼労務時間は驚くほど増加しています。<br><br>
-スマートグループはこのようなお悩みもクラウド管理で一発解決！国土交通省認定のクラウドシステムは業種問わずたくさんの法人様に選んでいただいており現在で約4,000以上(2021年度実績)の拠点でご利用いただいております。もちろんスマホ対応！<br><br>
-安全運転管理者には、今後も<span style="font-weight: bold; color: #DC3001;">「飲酒運転を絶対にしない、させない」</span>という職場環境づくりや取り組みが、今後も求められてきますが、弊社としてもできる限りのご提案やサポートを続け、飲酒運転での悲しいニュースを無くしていきたいと考えております。</p>
+                    <p class="business-show-cards__sub-title font-bold flex-ce">創エネ × 蓄エネ × 家計防衛</p>
+                    
+                    <h2 class="business-show-cards__title font-heavy">私たちは一生続く「家族の安心」をデザインします。</h2>
+
+                    <p class="business-show-cards__text">これまで「支払うのが当たり前」だった月々の<span style="font-weight: bold; color: #DC3001;">電気代</span>。自宅を「小さな発電所」に変えることで、高騰し続けるエネルギーコストを最小限に抑え、家計のランニングコストを根本から見直し、適正な商品をオーダーメイドでご提案。太陽光パネルで自給自足し、蓄電池で夜間もその電気を活用。
+
+                    <br>この仕組みにより、これまで家計に重くのしかかっていた年間平均20万円以上の光熱費負担を大幅に削減し、災害時でも電気が止まらない「安心」を提供します。今あなたの家庭が必要経費として支払っているコストを将来の資産へと変え、「電気を買わない自由」を実現します。</p>
+                         
                 </div>
                 <div class="business-show-cards__img">
                     <picture>
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg2-pc.png') ?>" media="(min-width: 780px)">
-                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg2-sm.png') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-show-panel0-cardimg0-pc.jpg') ?>" media="(min-width: 780px)">
+                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-show-panel0-cardimg0-pc.jpg') ?>" alt="">
                     </picture> 
                 </div>
             </li>
@@ -90,22 +93,19 @@
             </li>
             <li class="business-show-cards--li scroll-up">
                 <div class="business-show-cards__contents">
-                    <p class="business-show-cards__sub-title font-bold flex-ce">テレアポ代行事業</p>
+                    <p class="business-show-cards__sub-title font-bold flex-ce">パートナーシップ事業</p>
                     <h2 class="business-show-cards__title font-heavy">協業募集！御社のアポ取らせてください！</h2>
-                    <p class="business-show-cards__text">「良い商品なのに提案ができる場がない・・・」とお悩みのそこのあなた。<br>
-弊社は「テレアポ」という仕事に拘り続けて7年目。<br>
-<span style="font-weight: bold; color: #DC3001;">そのアポ、弊社に取らせてください！</span><br>
-スマートグループは長年のコールセンターの経験を基にテレアポ特化型の教育カリキュラムで全国に約100名の優秀な在宅アポインターが在籍しています。<br><br>
-一緒に御社の素晴らしい商品を全国に届けましょう！</p>
+                    <p class="business-show-cards__text">弊社の取り扱い商品販売パートナーとして、<br>販売代理店・取次店を担っていただける<br>企業・団体様を募集しております！<br><br>
+                弊社は全国の企業とパートナーシップを結んでおります。<br>パートナー企業様のお悩み解決と事業拡大をお手伝いします。<br><br>お互いの営業リソースや商材力を掛け合わせ、双方の利益拡大を目指します。まずは、お気軽にお問い合わせください。</p>
                 </div>
                 <div class="business-show-cards__img">
                     <picture>
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg3-pc.png') ?>" media="(min-width: 780px)">
-                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg3-sm.png') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg3-pc.jpg') ?>" media="(min-width: 780px)">
+                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg3-sm.jpg') ?>" alt="">
                     </picture> 
                 </div>
             </li>
-            <li class="business-show-cards--li business-show-cards--li--reverse scroll-up">
+            <!-- <li class="business-show-cards--li business-show-cards--li--reverse scroll-up">
                 <div class="business-show-cards__contents">
                     <p class="business-show-cards__sub-title font-bold flex-ce">テレワーク事業</p>
                     <h2 class="business-show-cards__title font-heavy">100名以上が在籍！在宅アポインター全国稼働中！</h2>
@@ -117,11 +117,11 @@
                 </div>
                 <div class="business-show-cards__img">
                     <picture>
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg4-pc.png') ?>" media="(min-width: 780px)">
-                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg4-sm.png') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg4-pc.jpg') ?>" media="(min-width: 780px)">
+                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-show-panel1-cardimg4-sm.jpg') ?>" alt="">
                     </picture> 
                 </div>
-            </li>
+            </li> -->
         </ul>
     </div>
 </section>

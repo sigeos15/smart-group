@@ -41,25 +41,28 @@ get_header();
 
 
 <section class="recruit-switch margin-center ">
-    <h2 class="recruit-switch__title t-center font-heavy t-center scroll-up">テレフォンアポインター／正社員<br>募集要項</h2>
+    <h2 class="recruit-switch__title t-center font-heavy t-center scroll-up"><!-- テレフォンアポインター／ -->正社員<br>募集要項</h2>
     <ul class="recruit-switch--ul d-grid scroll-up">
-        <li class="recruit-switch--li font-bold flex-ce js-tab <?php echo $_GET['flag'] === 'telephone' ? 'is-active' : ''; ?> <?php echo $_GET['flag'] ?? 'is-active'; ?>">テレフォンアポインター</li>
-        <li class="recruit-switch--li font-bold flex-ce js-tab <?php echo $_GET['flag'] === 'employee' ? 'is-active' : ''; ?>">正社員</li>
+        <li class="recruit-switch--li font-bold flex-ce js-tab <?php echo !isset($_GET['flag']) || $_GET['flag'] === 'employee' ? 'is-active' : ''; ?>">正社員</li>
+        <!-- <li class="recruit-switch--li font-bold flex-ce js-tab <?php echo $_GET['flag'] === 'telephone' ? 'is-active' : ''; ?> <?php echo $_GET['flag'] ?? 'is-active'; ?>">テレフォンアポインター</li> -->
+        
     </ul>
 </section>
 
 <section class="recruit-panel margin-center">
     <ul class="recruit-panel--ul margin-center">
-        <li class="recruit-panel--li js-panel scroll-up <?php echo $_GET['flag'] === 'telephone' ? 'is-show' : ''; ?> <?php echo $_GET['flag'] ?? 'is-show'; ?>">
-            <?php echo get_template_part('/template/recruit', 'telephone'); ?>
-        </li>
-        <li class="recruit-panel--li js-panel scroll-up <?php echo $_GET['flag'] === 'employee' ? 'is-show' : ''; ?>">
+        <li class="recruit-panel--li js-panel scroll-up <?php echo !isset($_GET['flag']) || $_GET['flag'] === 'employee' ? 'is-show' : ''; ?>">
             <?php echo get_template_part('/template/recruit', 'employee'); ?>
         </li>
+        <!-- <li class="recruit-panel--li js-panel scroll-up <?php echo $_GET['flag'] === 'telephone' ? 'is-show' : ''; ?> <?php echo $_GET['flag'] ?? 'is-show'; ?>">
+            <p>現在募集しておりません。</p>
+            <?php echo get_template_part('/template/recruit', 'telephone'); ?>
+        </li> -->
+        
     </ul>
 </section>
 
-
+<!--
 <section class="recruit-member">
     <h2 class="recruit-member__title t-center font-heavy">スマートグループのメンバー</h2>
     <p class="recruit-member__sub-title t-center font-bold font-multi-display">Smart Group Members</p>
@@ -113,26 +116,11 @@ get_header();
                     </div>
                 </div>
             </li>
-            <li class="recruit-member--li">
-                <div class="recruit-member__img">
-                    <picture>
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-member4-pc.png') ?>" media="(min-width: 960px)">
-                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/recruit-member4-sm.png') ?>" alt="">
-                    </picture> 
-                </div>
-                <div class="recruit-member__body">
-                    <div class="recruit-member__body__inner margin-center">
-                        <p class="recruit-member__body__name-top font-medium">Webマーケティング営業</p>
-                        <h3 class="recruit-member__body__name font-bold">畠山 開成</h3>
-                        <p class="recruit-member__body__name-bottom font-multi-display text-uppercase">KAISEI HATAKEYAMA</p>
-                        <p class="recruit-member__body__text">僕は営業が未経験でまだ入社したばかりです。スマートグループは研修制度が充実していて先輩の方達は優しく教え方が上手なので入社して良かったと心から思っています。早く独り立ちして一人前の営業になる為に今日も頑張ります！</p>
-                    </div>
-                </div>
-            </li>
+            
         </ul>
     </div>
 </section>
-
+-->
 <?php
 get_footer();
 ?>

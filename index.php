@@ -77,6 +77,16 @@
               </a>
             </div>
           </li>
+          <li class="front-hero-slider__slide">
+            <div class="front-hero-slider__interior">
+              <a href="https://residentialcaredevelopment.jp/" >
+                <picture >
+                    <source srcset="https://www.smart-group.jp/wp-content/uploads/2024/05/slide4-pc.png" media="(min-width: 960px)">
+                    <img class="" src="https://www.smart-group.jp/wp-content/uploads/2024/05/slide4-pc.png" alt="smart group">
+                </picture> 
+              </a>
+            </div>
+          </li>
       </ul>
       
       <!-- <div class="front-hero-slider__bullets pc-none-s glide__bullets" data-glide-el="controls[nav]"></div> -->
@@ -134,6 +144,15 @@
           </div>
           <h3 class="our-business__title font-heavy">販売・卸し事業</h3>
           <p class="our-business__text">コロナ対策衛生用品のPCR検査キットや非接触型体温計など数々の衛生用品や、美容機器などを取り扱っております。</p>
+        </li>
+        <li class="our-business--li">
+          <div class="our-business__img"> 
+            <a href="https://residentialcaredevelopment.jp/">
+              <img src="<?php echo get_theme_file_uri('/build/images/our-business-img4-sm.png') ?>" alt="">
+            </a>
+          </div>
+          <h3 class="our-business__title font-heavy">不動産事業</h3>
+          <p class="our-business__text">宅地建物取引業者免許証<br>免許証番号：兵庫県知事(1)第204731号</p>
         </li>
         <li class="our-business--li">
           <div class="our-business__img">

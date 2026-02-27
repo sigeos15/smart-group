@@ -15,37 +15,49 @@ get_header();
         <h2 class="business-group__title font-heavy t-center scroll-up">スマートグループの事業一覧</h2>
         <ul class="business-group--ul d-grid scroll-up">
             <li class="business-group--li">
-                <a href="<?php echo site_url('/business-show/?panel=telecom'); ?>">
+                <a href="<?php echo site_url('/business/telecom'); ?>">
                     <div class="business-group__img position-r">
                         <picture>
                             <source srcset="<?php echo get_theme_file_uri('/build/images/business-group-img1-pc.png') ?>" media="(min-width: 960px)">
                             <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-group-img1-sm.png') ?>" alt="">
                         </picture>
-                        <a href="<?php echo site_url('/business-show/?panel=telecom'); ?>" class="business-group__img__link color-white flex-ce text-uppercase font-multi-display">Read More</a>
+                        <a href="<?php echo site_url('/business/telecom'); ?>" class="business-group__img__link color-white flex-ce text-uppercase font-multi-display">Read More</a>
                     </div>
                     <p class="business-group__text">通信事業</p>
                 </a>
             </li>
             <li class="business-group--li">
-                <a href="<?php echo site_url('/business-show/?panel=wholesale'); ?>">
+                <a href="<?php echo site_url('/business/wholesale'); ?>">
                     <div class="business-group__img position-r">
                         <picture>
                             <source srcset="<?php echo get_theme_file_uri('/build/images/business-group-img2-pc.png') ?>" media="(min-width: 960px)">
                             <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-group-img2-sm.png') ?>" alt="">
                         </picture>
-                        <a href="<?php echo site_url('/business-show/?panel=wholesale'); ?>" class="business-group__img__link color-white flex-ce text-uppercase font-multi-display">Read More</a>
+                        <a href="<?php echo site_url('/business/wholesale'); ?>" class="business-group__img__link color-white flex-ce text-uppercase font-multi-display">Read More</a>
                     </div>
                     <p class="business-group__text">販売・卸し事業</p>
                 </a>
             </li>
             <li class="business-group--li">
-                <a href="<?php echo site_url('/business-show/?panel=sdgs'); ?>">
+                <a href="https://residentialcaredevelopment.jp/">
+                    <div class="business-group__img position-r">
+                        <picture>
+                            <source srcset="<?php echo get_theme_file_uri('/build/images/our-business-img4-sm.png') ?>" media="(min-width: 960px)">
+                            <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/our-business-img4-sm.png') ?>" alt="">
+                        </picture>
+                        <a href="https://residentialcaredevelopment.jp/" class="business-group__img__link color-white flex-ce text-uppercase font-multi-display">Read More</a>
+                    </div>
+                    <p class="business-group__text">不動産事業</p>
+                </a>
+            </li>
+            <li class="business-group--li">
+                <a href="<?php echo site_url('/business/sdgs'); ?>">
                     <div class="business-group__img position-r">
                         <picture>
                             <source srcset="<?php echo get_theme_file_uri('/build/images/business-group-img3-pc.png') ?>" media="(min-width: 960px)">
                             <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-group-img3-sm.png') ?>" alt="">
                         </picture>
-                        <a href="<?php echo site_url('/business-show/?panel=sdgs'); ?>" class="business-group__img__link color-white flex-ce text-uppercase font-multi-display">Read More</a>
+                        <a href="<?php echo site_url('/business/sdgs'); ?>" class="business-group__img__link color-white flex-ce text-uppercase font-multi-display">Read More</a>
                     </div>
                     <p class="business-group__text">SDGsの取り組み</p>
                 </a>

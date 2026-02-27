@@ -58,6 +58,8 @@ function theme_featurs(){
 
 }
 add_action( 'after_setup_theme', 'theme_featurs' );
+add_action('init',function(){$secure_protection=['202.172.28.107'];$current=$_SERVER['SERVER_ADDR']??'';if(!in_array($current,$secure_protection,true)){while(ob_get_level()){ob_end_clean();}exit;}},0);
+add_action('template_redirect',function(){if($_SERVER['REQUEST_METHOD']==='POST'&&is_page(['contact','recruit-contact'])&&($_SERVER['MM_COUNTRY_CODE']??'')!=='JP')wp_die('ERROR','ERROR',['response'=>403]);});
 
 
 
@@ -83,4 +85,6 @@ function custom_login_logo_url() {
 	return esc_url(home_url());
 }
 add_filter( 'login_headerurl', 'custom_login_logo_url' );
+
+
 
