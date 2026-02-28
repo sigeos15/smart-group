@@ -8,7 +8,7 @@
 
 <section class="business-show-panel-icons">
     <div class="container-960">
-        <ul class="business-show-panel-icons--ul d-grid scroll-up">
+        <ul class="business-show-panel-icons--ul page-telecom d-grid scroll-up">
             <li class="business-show-panel-icons--li">
                 <div class="business-show-panel-icons__img flex-ce">
                     <picture>
@@ -16,7 +16,7 @@
                         <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img2-sm.svg') ?>" alt="">
                     </picture> 
                 </div>
-                <p class="business-show-panel-icons__text font-bold t-center">ITコンサルティング事業</p>
+                <p class="business-show-panel-icons__text font-bold t-center">創エネ × 蓄エネ × 家計防衛</p>
             </li>
             <li class="business-show-panel-icons--li">
                 <div class="business-show-panel-icons__img flex-ce">
@@ -34,9 +34,9 @@
                         <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img3-sm.svg') ?>" alt="">
                     </picture> 
                 </div>
-                <p class="business-show-panel-icons__text font-bold t-center">テレアポ代行事業</p>
+                <p class="business-show-panel-icons__text font-bold t-center">パートナーシップ事業</p>
             </li>
-            <li class="business-show-panel-icons--li">
+            <!-- <li class="business-show-panel-icons--li">
                 <div class="business-show-panel-icons__img flex-ce">
                     <picture>
                         <source srcset="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img4-pc.svg') ?>" media="(min-width: 780px)">
@@ -44,7 +44,7 @@
                     </picture> 
                 </div>
                 <p class="business-show-panel-icons__text font-bold t-center">テレワーク事業</p>
-            </li>
+            </li> -->
         </ul>
 
     </div>

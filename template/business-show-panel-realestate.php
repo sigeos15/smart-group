@@ -75,6 +75,10 @@
                     <h2 class="business-show-cards__title font-heavy">スマートな土地活用で、資産価値を最大化。</h2>
                     <p class="business-show-cards__text">遊休地や狭小地、相続した土地など、眠っている資産を有効活用しませんか？<br>市場の動向を見極めた最適なプランニングで、安定した収益化を実現。<br>オーナー様の目的に合わせたご提案で、資産価値を長期的に高めます。</p>
 
+                    <br>
+
+                    <p><a href="https://smart-group-development.com/"><img src="<?php echo get_theme_file_uri('/build/images/cta_soudan.jpg') ?>" alt="" style="width:250px;border-radius:5px;"></a></p>
+
 					<br>
 
 					<p><a href="https://residentialcaredevelopment.jp/">介護施設専門レジデンシャルケアデベロップメントはコチラ→</a></p>

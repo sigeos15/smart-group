@@ -31,25 +31,25 @@
         <section class="footer__top">
             <ul class="footer__top--ul d-grid">
                 <li class="footer__top--li">
-                    <a href="https://www.instagram.com/smartgroup.co.ltd.all/" class="footer__top__link d-block" target="_blank">
+                    <a href="https://smart-group-development.com/" class="footer__top__link d-block" target="_blank">
                         <div class="footer__top__img footer__top__img--tra flex-ce">
                             <picture >
-                                <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img1-pc.svg') ?>" media="(min-width: 960px)">
-                                <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/footer-top-img1-sm.svg') ?>" alt="">
+                                <source srcset="<?php echo get_theme_file_uri('/build/images/footer-01.png') ?>" media="(min-width: 960px)">
+                                <img class="w-100 " src="<?php echo get_theme_file_uri('/build/images/footer-01.png') ?>" alt="">
                             </picture> 
                         </div>
-                        最新情報・お知らせ
+                        スマートグループ土地活用
                     </a>
                 </li>
                 <li class="footer__top--li">
-                    <a href="<?php echo site_url('/recruit'); ?>" class="footer__top__link d-block" >
-                        <div class="footer__top__img footer__top__img--tra footer__top__img--bg flex-ce">
+                    <a href="https://residentialcaredevelopment.jp/lp/kaigo-lp/" class="footer__top__link d-block" target="_blank">
+                        <div class="footer__top__img footer__top__img--tra flex-ce">
                             <picture >
-                                <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img2-pc.svg') ?>" media="(min-width: 960px)">
-                                <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/footer-top-img2-sm.svg') ?>" alt="">
+                                <source srcset="<?php echo get_theme_file_uri('/build/images/footer-02.png') ?>" media="(min-width: 960px)">
+                                <img class="w-100 " src="<?php echo get_theme_file_uri('/build/images/footer-02.png') ?>" alt="">
                             </picture> 
                         </div>
-                        採用情報
+                        介護施設専門 レジデンスケアデベロップメント
                     </a>
                 </li>
                 <li class="footer__top--li">
@@ -72,6 +72,28 @@
                             </picture> 
                         </div>
                         胡蝶蘭販売サイト
+                    </a>
+                </li>
+                <li class="footer__top--li">
+                    <a href="https://www.instagram.com/smartgroup.co.ltd.all/" class="footer__top__link d-block" target="_blank">
+                        <div class="footer__top__img footer__top__img--tra flex-ce">
+                            <picture >
+                                <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img1-pc.svg') ?>" media="(min-width: 960px)">
+                                <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/footer-top-img1-sm.svg') ?>" alt="">
+                            </picture> 
+                        </div>
+                        最新情報・お知らせ
+                    </a>
+                </li>
+                <li class="footer__top--li">
+                    <a href="<?php echo site_url('/recruit'); ?>" class="footer__top__link d-block" >
+                        <div class="footer__top__img footer__top__img--tra footer__top__img--bg flex-ce">
+                            <picture >
+                                <source srcset="<?php echo get_theme_file_uri('/build/images/footer-top-img2-pc.svg') ?>" media="(min-width: 960px)">
+                                <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/footer-top-img2-sm.svg') ?>" alt="">
+                            </picture> 
+                        </div>
+                        採用情報
                     </a>
                 </li>
             </ul>

@@ -69,7 +69,7 @@
           </li>
           <li class="front-hero-slider__slide">
             <div class="front-hero-slider__interior">
-              <a href="https://residentialcaredevelopment.jp/" >
+              <a href="https://smart-group-development.com/" >
                 <picture >
                     <source srcset="<?php echo get_theme_file_uri('/build/images/slide3-pc.jpg') ?>" media="(min-width: 960px)">
                     <img class="" src="<?php echo get_theme_file_uri('/build/images/slide3-pc.jpg') ?>" alt="smart group">
@@ -147,7 +147,7 @@
         </li>
         <li class="our-business--li">
           <div class="our-business__img"> 
-            <a href="https://residentialcaredevelopment.jp/">
+            <a href="https://www.smart-group.jp/realestate/">
               <img src="<?php echo get_theme_file_uri('/build/images/our-business-img4-sm.png') ?>" alt="">
             </a>
           </div>
@@ -223,7 +223,8 @@
         <p class="home-recruit__title font-bold">ともに成長を<br>目指す皆さまへ。</p>
         <ul class="home-recruit--ul">
           <li class="home-recruit--li anima-image-scale">
-            <a href="<?php echo site_url('/recruit/?flag=telephone'); ?>" >
+            <!-- <a href="<?php echo site_url('/recruit/?flag=telephone'); ?>" > -->
+            <a href="<?php echo site_url('/recruit/?flag=employee'); ?>" >
               <picture>
                   <source srcset="<?php echo get_theme_file_uri('/build/images/recruit-img1-pc.png') ?>" media="(min-width: 960px)">
                   <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/recruit-img1-sm.png') ?>" alt="">

@@ -8,7 +8,15 @@ get_header();
     'page' => 'telecom',
 ]); ?>
 <?php echo get_template_part('/inc/breadcrumb', null, 'pc-on-s'); ?>
-
+<style>
+    @media only screen and (min-width: 960px){
+        .business-show-panel-icons--ul.page-telecom{
+            gap:40px 110px ;
+            grid-template-columns: repeat(auto-fit, calc((100% - 220px) / 3));
+            padding: 0 60px;
+        }
+    }
+</style>
 <section class="business-show-switch">
     <div class="business-show-switch__inner margin-center">
         <div class="business-show-switch__logo flex-ce">

@@ -10,6 +10,9 @@ get_header();
 <?php echo get_template_part('/inc/breadcrumb', null, 'pc-on-s'); ?>
 
 <style>
+        .page-header.realestate{
+            background: url(<?php echo get_theme_file_uri('/build/images/realestate-header-bg-sm.png') ?>);
+        }
     @media only screen and (min-width: 960px){
         .business-show-panel-icons--ul.page-realestate{
             gap:40px 110px ;
@@ -17,15 +20,26 @@ get_header();
             padding: 0 60px;
         }
         .page-header.realestate{
-            background: url(<?php echo get_theme_file_uri('/build/images/realestate-header-bg-pc.png') ?>) no-repeat center;
-            background-size: cover;
-        }
-    @media only screen and (min-width: 530px) {
-        .page-header.realestate{
-            background: url(<?php echo get_theme_file_uri('/build/images/realestate-header-bg-pc.png') ?>) no-repeat center;
-            background-size: cover;
+            background: url(<?php echo get_theme_file_uri('/build/images/realestate-header-bg-pc.png') ?>);
+            background-position:right;
+            background-size:980px 100%;
+            background-repeat: no-repeat;
         }
     }
+    @media only screen and (min-width: 530px) {
+        .page-header.realestate{
+            background: url(<?php echo get_theme_file_uri('/build/images/realestate-header-bg-pc.png') ?>);
+            background-position:right;
+            background-size:980px 100%;
+            background-repeat: no-repeat;
+        }
+    }
+
+    @media only screen and (min-width: 1400px) {
+        .business-show-panel-icons--ul.page-realestate{
+            background-size: 980px 100%;
+        }
+        
     }
 </style>
 

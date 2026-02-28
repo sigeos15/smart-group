@@ -114,7 +114,7 @@
                                 <li style="opacity: 0; pointer-events: none;">TOP</li>
                                 <li><a href="<?php echo site_url('/telecom'); ?>">通信事業</a></li>
                                 <li><a href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業</a></li>
-                                <li><a href="https://residentialcaredevelopment.jp/">不動産事業</a></li>
+                                <li><a href="https://www.smart-group.jp/realestate/">不動産事業</a></li>
                                 <li><a href="<?php echo site_url('/sdgs'); ?>">SDGsの取り組み</a></li>
                                 <li style="opacity: 0; pointer-events: none;">採用情報</li>
                             </ul>
