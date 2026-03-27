@@ -57,7 +57,7 @@
                     <a href="<?php echo site_url('/'); ?>">
                         <picture >
                             <source srcset="<?php echo get_theme_file_uri('/build/images/header-pc-logo.png') ?>" media="(min-width: 780px)">
-                            <img class="w-100 header__img--hum-off" src="<?php echo get_theme_file_uri('/build/images/header-sm-logo-off.png') ?>" alt="">
+                            <img class="w-100 header__img--hum-off" src="<?php echo get_theme_file_uri('/build/images/header-pc-logo.png') ?>" alt="">
                         </picture> 
                         <img class="w-100 header__img--hum-on" src="<?php echo get_theme_file_uri('/build/images/header-sm-logo-on.png') ?>" alt="">
                     </a>
