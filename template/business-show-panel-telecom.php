@@ -12,8 +12,8 @@
             <li class="business-show-panel-icons--li">
                 <div class="business-show-panel-icons__img flex-ce">
                     <picture>
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img2-pc.svg') ?>" media="(min-width: 780px)">
-                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img2-sm.svg') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img2-pc.png') ?>" media="(min-width: 780px)">
+                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img2-pc.png') ?>" alt="">
                     </picture> 
                 </div>
                 <p class="business-show-panel-icons__text font-bold t-center">創エネ × 蓄エネ × 家計防衛</p>
@@ -30,8 +30,8 @@
             <li class="business-show-panel-icons--li">
                 <div class="business-show-panel-icons__img flex-ce">
                     <picture>
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img3-pc.svg') ?>" media="(min-width: 780px)">
-                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img3-sm.svg') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img3-pc.png') ?>" media="(min-width: 780px)">
+                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-shoe-panel1-img3-pc.png') ?>" alt="">
                     </picture> 
                 </div>
                 <p class="business-show-panel-icons__text font-bold t-center">パートナーシップ事業</p>
