@@ -128,13 +128,13 @@
     <div class="container-m">
       <ul class="our-business--ul d-grid position-r scroll-up">
         <li class="our-business--li">
-          <div class="our-business__img">
-            <a href="<?php echo site_url('/telecom'); ?>">
-              <img src="<?php echo get_theme_file_uri('/build/images/our-business-img1-sm.png') ?>" alt="">
+          <div class="our-business__img"> 
+            <a href="https://www.smart-group.jp/realestate/">
+              <img src="<?php echo get_theme_file_uri('/build/images/our-business-img4-sm.png') ?>" alt="">
             </a>
           </div>
-          <h3 class="our-business__title font-heavy">通信事業</h3>
-          <p class="our-business__text">コスト削減にとことん拘り、省エネ商品の販売や地球環境を考えたインフラ提案など、様々なシーンに合わせてお客様にベストなご提案をしています。</p>
+          <h3 class="our-business__title font-heavy">不動産事業</h3>
+          <p class="our-business__text">不動産の未来を、確かなものに<br>土地活用・投資・リーシングのご相談は、<br>スマートグループへ。<br>宅地建物取引業者免許証<br>免許証番号：兵庫県知事(1)第204731号</p>
         </li>
         <li class="our-business--li">
           <div class="our-business__img"> 
@@ -143,16 +143,16 @@
             </a>
           </div>
           <h3 class="our-business__title font-heavy">販売・卸し事業</h3>
-          <p class="our-business__text">コロナ対策衛生用品のPCR検査キットや非接触型体温計など数々の衛生用品や、美容機器などを取り扱っております。</p>
+          <p class="our-business__text">衛生用品や日用品、電化製品を中心に、幅広い商品の販売・卸事業を展開しています。<br>品質と信頼を大切にし、お客様のビジネスや環境づくりをサポートします。</p>
         </li>
         <li class="our-business--li">
-          <div class="our-business__img"> 
-            <a href="https://www.smart-group.jp/realestate/">
-              <img src="<?php echo get_theme_file_uri('/build/images/our-business-img4-sm.png') ?>" alt="">
+          <div class="our-business__img">
+            <a href="<?php echo site_url('/telecom'); ?>">
+              <img src="<?php echo get_theme_file_uri('/build/images/our-business-img1-sm.png') ?>" alt="">
             </a>
           </div>
-          <h3 class="our-business__title font-heavy">不動産事業</h3>
-          <p class="our-business__text">宅地建物取引業者免許証<br>免許証番号：兵庫県知事(1)第204731号</p>
+          <h3 class="our-business__title font-heavy">通信事業</h3>
+          <p class="our-business__text">コスト削減にとことん拘り、省エネ商品の販売や地球環境を考えたインフラ提案など、様々なシーンに合わせてお客様にベストなご提案をしています。</p>
         </li>
         <li class="our-business--li">
           <div class="our-business__img">
