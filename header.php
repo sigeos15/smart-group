@@ -142,13 +142,13 @@
                                 <a class="header__hum__link font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/business'); ?>">事業紹介<span class="header__hum__link--span font-multi-display text-uppercase font-normal">Business</span></a>
                             </li>
                             <li class="header__hum--li">
-                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/telecom'); ?>">通信事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">communication</span></a>
+                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="https://www.smart-group.jp/realestate//">不動産事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">REAL ESTATE</span></a>
                             </li>
                             <li class="header__hum--li">
                                 <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">Sales Wholesale</span></a>
                             </li>
                             <li class="header__hum--li">
-                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="https://residentialcaredevelopment.jp/">不動産事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">LEAL ESTATE</span></a>
+                                <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/telecom'); ?>">通信事業<span class="header__hum__link--span font-multi-display text-uppercase font-normal">communication</span></a>
                             </li>
                             <li class="header__hum--li">
                                 <a class="header__hum__link header__hum__link--child font-source-han-sans-cjk-ja font-medium letter-spacing-l color-white" href="<?php echo site_url('/sdgs'); ?>">SDGsの取り組み<span class="header__hum__link--span font-multi-display text-uppercase font-normal">SDGs Initiatives</span></a>
