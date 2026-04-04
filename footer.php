@@ -144,24 +144,27 @@
                     </picture> 
                 </div>
                 <div class="footer__bottom__left__text">
-                    <div class="footer__bottom__left__text__header d-flex align-items-start justify-content-between">
+                    <div clas   s="footer__bottom__left__text__header d-flex align-items-start justify-content-between">
                         <p class="footer__bottom__left__text--text font-bold">株式会社スマートグループ</p>
                         <a href="https://goo.gl/maps/RYeEoiiwf19gzyNb9" class="footer__bottom__left__text__header--btn flex-ce font-heavy color-white" target="_blank">MAP</a>
                     </div>
-                    <p class="footer__bottom__left__text--text footer__bottom__left__text--text1">〒660-0868 兵庫県尼崎市西御園町119番地3 <br>第一寺町ビル7F</p>
+                    <p class="footer__bottom__left__text--text footer__bottom__left__text--text1">本社:〒660-0868 兵庫県尼崎市西御園町119番地3 <br>第一寺町ビル7F</p>
                     
                     <p class="footer__bottom__left__text--text footer__bottom__left__text--text1"><a href="tel:+06-4950-4776" class="footer__bottom__left__text--text font-bold">TEL. 06-4950-4776</a><a href="tel:06-4950-9398" class="footer__bottom__left__text--text font-bold">FAX. 06-4950-9398</a></p>
                     <p class="footer__bottom__left__text--text footer__bottom__left__text--text1">横浜支店:〒230-0071 横浜市鶴見区駒岡4-23-72<br>パティオ駒岡15号館204</p>
                 </div>
                 <div class="footer__bottom__left__insta">
-                    <a href="https://www.instagram.com/smartgroup.co.ltd.all/" target="_blank" class="footer__bottom__left__insta__header d-block font-medium font-multi-display color-white">
-                        FOLLW US ON
-                        <span>
-                            <svg id="instagram" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-                            <path id="instagram-2" data-name="instagram" d="M7.927,35.723a4.1,4.1,0,1,0,4.1,4.1A4.1,4.1,0,0,0,7.927,35.723Zm0,6.769a2.667,2.667,0,1,1,2.666-2.667,2.672,2.672,0,0,1-2.666,2.667Zm5.226-6.937A.957.957,0,1,1,12.2,34.6.955.955,0,0,1,13.153,35.555Zm2.716.971a4.736,4.736,0,0,0-1.292-3.352,4.765,4.765,0,0,0-3.352-1.292c-1.321-.075-5.279-.075-6.6,0A4.758,4.758,0,0,0,1.273,33.17,4.751,4.751,0,0,0-.019,36.523c-.075,1.321-.075,5.28,0,6.6a4.736,4.736,0,0,0,1.292,3.353,4.771,4.771,0,0,0,3.352,1.292c1.321.075,5.279.075,6.6,0a4.734,4.734,0,0,0,3.352-1.292,4.767,4.767,0,0,0,1.292-3.353C15.944,41.8,15.944,37.847,15.869,36.526Zm-1.706,8.015a2.7,2.7,0,0,1-1.521,1.521c-1.053.418-3.552.321-4.715.321s-3.666.093-4.715-.321a2.7,2.7,0,0,1-1.521-1.521c-.418-1.053-.321-3.552-.321-4.716s-.093-3.667.321-4.716a2.7,2.7,0,0,1,1.521-1.521c1.053-.418,3.552-.321,4.715-.321s3.666-.093,4.715.321a2.7,2.7,0,0,1,1.521,1.521c.418,1.053.321,3.552.321,4.716S14.58,43.492,14.163,44.541Z" transform="translate(0.075 -31.825)" fill="#fff"/>
-                            </svg>
-                        </span>
+                    <a href="https://www.instagram.com/smartgroup.co.ltd.all/" target="_blank" class="footer__bottom__left__insta__header d-flex align-items-center justify-content-between font-medium font-multi-display color-white">
+                        <div>
+                            FOLLW US ON
+                            <span>
+                                <svg id="instagram" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                                <path id="instagram-2" data-name="instagram" d="M7.927,35.723a4.1,4.1,0,1,0,4.1,4.1A4.1,4.1,0,0,0,7.927,35.723Zm0,6.769a2.667,2.667,0,1,1,2.666-2.667,2.672,2.672,0,0,1-2.666,2.667Zm5.226-6.937A.957.957,0,1,1,12.2,34.6.955.955,0,0,1,13.153,35.555Zm2.716.971a4.736,4.736,0,0,0-1.292-3.352,4.765,4.765,0,0,0-3.352-1.292c-1.321-.075-5.279-.075-6.6,0A4.758,4.758,0,0,0,1.273,33.17,4.751,4.751,0,0,0-.019,36.523c-.075,1.321-.075,5.28,0,6.6a4.736,4.736,0,0,0,1.292,3.353,4.771,4.771,0,0,0,3.352,1.292c1.321.075,5.279.075,6.6,0a4.734,4.734,0,0,0,3.352-1.292,4.767,4.767,0,0,0,1.292-3.353C15.944,41.8,15.944,37.847,15.869,36.526Zm-1.706,8.015a2.7,2.7,0,0,1-1.521,1.521c-1.053.418-3.552.321-4.715.321s-3.666.093-4.715-.321a2.7,2.7,0,0,1-1.521-1.521c-.418-1.053-.321-3.552-.321-4.716s-.093-3.667.321-4.716a2.7,2.7,0,0,1,1.521-1.521c1.053-.418,3.552-.321,4.715-.321s3.666-.093,4.715.321a2.7,2.7,0,0,1,1.521,1.521c.418,1.053.321,3.552.321,4.716S14.58,43.492,14.163,44.541Z" transform="translate(0.075 -31.825)" fill="#fff"/>
+                                </svg>
+                            </span>
+                        </div> 
                     </a>
+                    <img class="keieikaikaku" src="https://www.smart-group.jp/wp-content/themes/smartgroup/build/images/keieikeikaku.png" alt="">
                     <p class="footer__bottom__left__insta--text font-multi-display">©2022 SmartGroup inc.</p>
                 </div>
             </div>
