@@ -43,6 +43,12 @@
                 margin: auto;
             }
         }
+        img.keieikaikaku {
+            position: absolute;
+            max-width: 100px;
+            margin-left: 200px;
+            margin-top: -50px;
+        }
     </style>
 
     <?php wp_head(); ?>
@@ -112,9 +118,9 @@
                         <nav class="d-flex">
                         <ul class="header__pc-nav--ul d-flex align-items-center justify-content-between">
                                 <li style="opacity: 0; pointer-events: none;">TOP</li>
-                                <li><a href="<?php echo site_url('/telecom'); ?>">通信事業</a></li>
-                                <li><a href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業</a></li>
                                 <li><a href="https://www.smart-group.jp/realestate/">不動産事業</a></li>
+                                <li><a href="<?php echo site_url('/wholesale'); ?>">販売・卸し事業</a></li>
+                                <li><a href="<?php echo site_url('/telecom'); ?>">通信事業</a></li>
                                 <li><a href="<?php echo site_url('/sdgs'); ?>">SDGsの取り組み</a></li>
                                 <li style="opacity: 0; pointer-events: none;">採用情報</li>
                             </ul>
