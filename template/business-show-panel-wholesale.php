@@ -57,13 +57,13 @@
             <li class="business-show-cards--li scroll-up">
                 <div class="business-show-cards__contents">
                     <p class="business-show-cards__sub-title font-bold flex-ce">販売・卸し事業</p>
-                    <h2 class="business-show-cards__title font-heavy">衛生日用品から雑貨、美容家電まで幅広く！</h2>
-                    <p class="business-show-cards__text">コロナ対策アイテムや検査キット、オフィス周りの必需品アルコールやマスクなど、小ロットから販売中！なんでもご相談ください！</p>
+                    <h2 class="business-show-cards__title font-heavy">高品質な商品を通じて、快適で安心できる環境づくりに貢献！</h2>
+                    <p class="business-show-cards__text">衛生用品から日用品、雑貨、家電製品まで、幅広い商品の販売・卸事業を行っています。<br>旬な商品からオフィス用品、生活用品をはじめ、さまざまな業種・用途に対応した商品をご提案。<br>小ロットでのご注文にも対応し、法人・店舗のお客様を中心に柔軟に対応しています。<br>「こんな商品は扱っていますか？」など、商品に関するご相談もお気軽にお問い合わせください。</p>
                 </div>
                 <div class="business-show-cards__img">
                     <picture>
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-show-panel2-cardimg1-pc.png') ?>" media="(min-width: 780px)">
-                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-show-panel2-cardimg1-sm.png') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/business-show-panel2-cardimg1-pc.jpg') ?>" media="(min-width: 780px)">
+                        <img class="w-100" src="<?php echo get_theme_file_uri('/build/images/business-show-panel2-cardimg1-pc.jpg') ?>" alt="">
                     </picture> 
                 </div>
             </li>

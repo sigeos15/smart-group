@@ -81,7 +81,7 @@
 
 					<br>
 
-					<p><a href="https://residentialcaredevelopment.jp/">介護施設専門レジデンシャルケアデベロップメントはコチラ→</a></p>
+					<p><a style="color:#086e8a;" href="https://residentialcaredevelopment.jp/">介護施設専門レジデンシャルケアデベロップメントはコチラ</a></p>
                 </div>
                 <div class="business-show-cards__img">
                     <picture>

@@ -23,8 +23,8 @@
             <ul class="text-contents__imgs">
                 <li class="text-contents__imgs__img">
                     <picture >
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img1-pc.png') ?>" media="(min-width: 960px)">
-                        <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img1-sm.png') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img7-pc.jpg') ?>" media="(min-width: 960px)">
+                        <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img7-pc.jpg') ?>" alt="">
                     </picture> 
                 </li>
                 <li class="text-contents__imgs__img">
@@ -35,20 +35,20 @@
                 </li>
                 <li class="text-contents__imgs__img">
                     <picture >
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img3-pc.png') ?>" media="(min-width: 960px)">
-                        <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img3-sm.png') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img8-pc.jpg') ?>" media="(min-width: 960px)">
+                        <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img8-pc.jpg') ?>" alt="">
                     </picture> 
                 </li>
                 <li class="text-contents__imgs__img">
                     <picture >
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img4-pc.png') ?>" media="(min-width: 960px)">
-                        <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img4-sm.png') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img10-pc.jpg') ?>" media="(min-width: 960px)">
+                        <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img10-pc.jpg') ?>" alt="">
                     </picture> 
                 </li>
                 <li class="text-contents__imgs__img">
                     <picture >
-                        <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img5-pc.png') ?>" media="(min-width: 960px)">
-                        <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img5-sm.png') ?>" alt="">
+                        <source srcset="<?php echo get_theme_file_uri('/build/images/welfare-img9-pc.jpg') ?>" media="(min-width: 960px)">
+                        <img class="" src="<?php echo get_theme_file_uri('/build/images/welfare-img9-pc.jpg') ?>" alt="">
                     </picture> 
                 </li>
                 <li class="text-contents__imgs__img">
